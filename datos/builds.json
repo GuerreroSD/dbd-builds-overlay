@@ -1,0 +1,6569 @@
+{
+ "fuentes": {
+  "otz": "https://otzdarva-builds.com",
+  "gt": "https://www.gamingtoolkits.com/dead-by-daylight/tools/builds/killer-builds"
+ },
+ "builds": [
+  {
+   "nombre": "Beginner Build (M1 Killers)",
+   "killer": null,
+   "perks": [
+    "Sloppy_Butcher",
+    "K25P01",
+    "K25P02",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "Sloppy_Butcher": [
+     "K25P03",
+     "Brutal_Strength"
+    ],
+    "K25P01": [],
+    "K25P02": [
+     "Tinkerer",
+     "NurseCalling"
+    ],
+    "No_One_Escapes_Death": [
+     "Unrelenting",
+     "Enduring"
+    ]
+   },
+   "notas": [
+    "Best used on \"M1\" Killers (who mostly down with their basic attack and move at the usual 4.6m/s speed), like Trapper or Wraith.",
+    "Uses only common perks available to all Killers (with some alternatives from the 5 free ones).",
+    "Use this as a starting point! Feel free to switch to stronger perks if you have them."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Build (M2 Killers)",
+   "killer": null,
+   "perks": [
+    "K25P03",
+    "K25P01",
+    "Spies_From_The_Shadows",
+    "Bitter_Murmur"
+   ],
+   "alts": {
+    "K25P03": [
+     "Agitation"
+    ],
+    "K25P01": [],
+    "Spies_From_The_Shadows": [],
+    "Bitter_Murmur": [
+     "Whispers",
+     "Deerstalker",
+     "NurseCalling"
+    ]
+   },
+   "notas": [
+    "Best used on \"M2\" Killers who mostly rely on their special attack to down, like Nurse or Huntress.",
+    "Uses only common perks available to all Killers (with some alternatives from the 5 free ones).",
+    "Bitter Murmur provides great information later on; be ready to see everyone for 20 seconds in the endgame! You can also practice using Whispers to reliably find Survivors if you want to.",
+    "Use this as a starting point! Feel free to switch to stronger perks if you have them."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Easy-Info Hivemind Build",
+   "killer": null,
+   "perks": [
+    "K24P01",
+    "Hex_Ruin",
+    "K42P03",
+    "HexUndying"
+   ],
+   "alts": {
+    "K24P01": [],
+    "Hex_Ruin": [],
+    "K42P03": [],
+    "HexUndying": [
+     "K37P03"
+    ]
+   },
+   "notas": [
+    "Extremely simple to use build that literally works on any Killer and requires very little input from you.",
+    "With Lethal Pursuer, you'll be guaranteed to find a good target for a quick first chase (and possibly interrupt someone if they spawn on top of your totems).",
+    "After your first hook, Hex: Hivemind will activate and you'll be able to see gen progression based on the intensity of the aura. Interrupting these gens will make them immediately start regressing thanks to Hex: Ruin."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Heavy Slowdown Build",
+   "killer": null,
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "pop_goes_the_weasel",
+    "K44P03"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "K38P02"
+    ],
+    "K26P02": [],
+    "pop_goes_the_weasel": [],
+    "K44P03": [
+     "K24P03",
+     "ThrillingTremors",
+     "Tinkerer",
+     "K27P02"
+    ]
+   },
+   "notas": [
+    "Focuses almost entirely on gen slowdown.",
+    "Not a lot of info from your perks, so make sure your tracking is on point.",
+    "Ideal for Killers with built-in detection tools or high mobility."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Stall & Stealth Build",
+   "killer": null,
+   "perks": [
+    "K42P02",
+    "CorruptIntervention",
+    "ThrillingTremors",
+    "K35P03"
+   ],
+   "alts": {
+    "K42P02": [],
+    "CorruptIntervention": [
+     "K25P01"
+    ],
+    "ThrillingTremors": [
+     "K26P01"
+    ],
+    "K35P03": [
+     "DeadMansSwitch",
+     "NurseCalling",
+     "Hex_Ruin"
+    ]
+   },
+   "notas": [
+    "Secret Project grants stealth throughout the match anytime a gen is blocked. If you're running Corrupt Intervetion, this includes the very start of the match too!!",
+    "Perfect for Killers without built-in stealth abilities that can greatly benefit from ambushing Survivors off-guard."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Tracking Build",
+   "killer": null,
+   "perks": [
+    "Hex_Ruin",
+    "K26P02",
+    "K42P01",
+    "Surveillance"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "K26P02": [],
+    "K42P01": [
+     "HexUndying",
+     "Surge"
+    ],
+    "Surveillance": []
+   },
+   "notas": [
+    "Surveillance constantly turns gens white if they regress and yellow when worked on.",
+    "Your Killer uses only basic attacks? You can try to use Surge to replace one of the regression perks.",
+    "This build works great with Stealth Killers in general."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Divide & Conquer Build",
+   "killer": null,
+   "perks": [
+    "Discordance",
+    "Tinkerer",
+    "K25P01",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "Discordance": [],
+    "Tinkerer": [],
+    "K25P01": [
+     "K42P01"
+    ],
+    "No_One_Escapes_Death": [
+     "K23P03"
+    ]
+   },
+   "notas": [
+    "Discordance makes it easier to split Survivors apart so that Tinkerer is easier to act on.",
+    "Even if they split up, they'll never pop too many gens at once due to No Holds Barred.",
+    "Pay attention to the last gen being done so that your endgame perk (NWO or NOED) has a huge impact.",
+    "The info from this build is great on Killers with timed powers like Plague or Oni."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "M1 Cooldown Build",
+   "killer": null,
+   "perks": [
+    "Save_The_Best_For_Last",
+    "K44P01",
+    "Surge",
+    "CorruptIntervention"
+   ],
+   "alts": {
+    "Save_The_Best_For_Last": [],
+    "K44P01": [],
+    "Surge": [
+     "Hex_Ruin",
+     "BBQAndChilli",
+     "K25P01"
+    ],
+    "CorruptIntervention": [
+     "K26P02",
+     "K23P03"
+    ]
+   },
+   "notas": [
+    "A strong and fun build for M1-based Killers (the ones that primarily use their basic attack to injure and down Survivors and move mostly at regular speed).",
+    "Thanks to Celestial Witness, you will constantly move the Obsession to a distant Survivor so you can gain tokens of \"Keep Them Waiting\" (also known as Save the Best for Last).",
+    "Try to be very aggressive with this build! Your short cooldown allows to quickly punish bodyblocks or shred through health states.",
+    "Your final two perks are there to help slow down the game in the background."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Endgame Build",
+   "killer": null,
+   "perks": [
+    "K23P03",
+    "RememberMe",
+    "No_One_Escapes_Death",
+    "Bitter_Murmur"
+   ],
+   "alts": {
+    "K23P03": [],
+    "RememberMe": [],
+    "No_One_Escapes_Death": [
+     "K29P03",
+     "Rancor"
+    ],
+    "Bitter_Murmur": [
+     "FireUp",
+     "BloodWarden",
+     "K25P01",
+     "K34P03"
+    ]
+   },
+   "notas": [
+    "\"No Way Out\" & \"Remember Me\" will buy you tons of time in the endgame. Even if you haven't maxed out their stacks completely, they'll still be really good.",
+    "\"Hex: No One Escapes Death\" is your endgame surprise. If your Killer doesn't primarily use their basic attack to down, the perk \"Terminus\" might make more sense (especially on Killers that are already good at injuring people such as Plague or Twins).",
+    "Your final perk is there to give you a small boost or set the stage beforehand. Pick one that makes sense for your Killer!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Compromised Gen Build",
+   "killer": null,
+   "perks": [
+    "CorruptIntervention",
+    "K40P01",
+    "K32P03",
+    "K44P03"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "K35P02"
+    ],
+    "K40P01": [
+     "Tinkerer",
+     "Bitter_Murmur"
+    ],
+    "K32P03": [],
+    "K44P03": [
+     "No_One_Escapes_Death",
+     "K23P03",
+     "FireUp",
+     "K24P03"
+    ]
+   },
+   "notas": [
+    "A build useful on a variety of Killers, focused on triggering powerful effects when compromised gens are completed by the Survivors.",
+    "Corrupt Intervention reduces the amount of generators available early so it's a bit easier to keep an eye on them. Kick them to set up both of your gen-compromise perks!",
+    "If your Killer doesn't benefit much from the Basic Attack cooldown from \"Help Wanted\", feel free to switch that perk out!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435456",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "DeadMansSwitch",
+    "Agitation"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K26P02": [],
+    "DeadMansSwitch": [
+     "Hex_Ruin",
+     "K26P01"
+    ],
+    "Agitation": [
+     "Surge",
+     "K41P01"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Focuses heavily on gen slowdown. Agitation can help you to reliably reach your Scourge Hooks and hook in uncomfortable areas near gens or even basement, which is always scary against Trapper."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Compromised Build",
+   "killer": "268435456",
+   "perks": [
+    "CorruptIntervention",
+    "K40P01",
+    "K32P03",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "K24P01",
+     "Whispers"
+    ],
+    "K40P01": [],
+    "K32P03": [],
+    "No_One_Escapes_Death": [
+     "RememberMe"
+    ]
+   },
+   "notas": [
+    "Corrupt Intervention buys you a bit of time to set up a couple traps quickly. Later on, you'll try to keep an area of the map under control and occasionally kick gens to set up your gen-compromise perks.",
+    "These perks give you stealth, haste, attack cooldown recovery and even gen regression for a limited time. Try to trap around very strong loops; weaker ones will be very easy to outplay with these effects.",
+    "NOED can be crippling if you prepare ahead; try to get rid of strong pallets early (especially near gates) and make sure that you trigger your compromised perks on the final generator."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Stealth Gen Block Build",
+   "killer": "268435456",
+   "perks": [
+    "CorruptIntervention",
+    "K42P02",
+    "ThrillingTremors",
+    "K42P01"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K42P02": [],
+    "ThrillingTremors": [
+     "K26P01",
+     "K25P01"
+    ],
+    "K42P01": [
+     "K35P03",
+     "Surge",
+     "DeadMansSwitch"
+    ]
+   },
+   "notas": [
+    "Variation of the \"Stealth & Stall\" build that works wonder here. You'll become Undetectable throughout the match thanks to Secret Project and will be able to contest generators with your 4th perk."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435456",
+   "perks": [
+    "K25P01",
+    "Whispers",
+    "Agitation",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Whispers": [
+     "Spies_From_The_Shadows",
+     "Sloppy_Butcher"
+    ],
+    "Agitation": [
+     "Brutal_Strength",
+     "Tinkerer",
+     "K25P02"
+    ],
+    "No_One_Escapes_Death": [
+     "Unrelenting"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Whispers will let you know if someone is nearby (so you're aware that any traps placed might get spotted). It's a great tool to quickly find Survivors early on after quickly setting down a trap or two and will also help later to make sure you never search empty areas. Try one of the suggested alternatives instead if you prefer.",
+    "Agitation allows us to easily reach basement or an area that we've already trapped extensively. Other perks such as Tinkerer can help us keep up with gens and be ready for the endgame.",
+    "No One Escapes Death can be devastating in the endgame. Don't forget that you can trap it (or trap exit gates) if the situation calls for it!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435457",
+   "perks": [
+    "BBQAndChilli",
+    "K26P02",
+    "K42P01",
+    "Sloppy_Butcher"
+   ],
+   "alts": {
+    "BBQAndChilli": [],
+    "K26P02": [
+     "Surge"
+    ],
+    "K42P01": [],
+    "Sloppy_Butcher": [
+     "Bamboozle"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Pain Res & TBTC help you slow down gens without much time wasted. Perks like Surge are good alternatives too.",
+    "Sloppy Butcher helps keep survivors injured, but can be swapped to Bamboozle if you struggle with windows."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Kick Build",
+   "killer": "268435457",
+   "perks": [
+    "K40P01",
+    "K32P03",
+    "DragonsGrip",
+    "K44P03"
+   ],
+   "alts": {
+    "K40P01": [
+     "Mindbreaker"
+    ],
+    "K32P03": [
+     "Discordance",
+     "Tinkerer"
+    ],
+    "DragonsGrip": [
+     "Mindbreaker",
+     "K24P03"
+    ],
+    "K44P03": [
+     "K27P02",
+     "K30P01"
+    ]
+   },
+   "notas": [
+    "Dragon's Grip makes it risky for Survivors to return to a generator that you kicked.",
+    "This build is even stronger if you run the iridescent \"All Seeing - Blood\" add-on to have perfect info on gen progress. Otherwise, you'll need some perk like Tinkerer or Thrilling Tremors to keep an eye on the gens (or your own intuition)."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex-Oriented Build",
+   "killer": "268435457",
+   "perks": [
+    "Hex_Ruin",
+    "HexBloodFavor",
+    "BBQAndChilli",
+    "HexUndying"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "HexBloodFavor": [],
+    "BBQAndChilli": [
+     "K42P03",
+     "K34P02"
+    ],
+    "HexUndying": [
+     "Hex_Thrill_Of_The_Hunt"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435457",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "Whispers",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "K25P03"
+    ],
+    "Whispers": [
+     "Spies_From_The_Shadows",
+     "Bitter_Murmur"
+    ],
+    "No_One_Escapes_Death": [
+     "Unrelenting"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Whispers is a great perk on Wraith; it allows you to quickly move around the map until it activates, letting you know you're getting close to someone. \"Spies from the Shadows\" or \"Bitter Murmur\" are good alternatives as well."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435458",
+   "perks": [
+    "CorruptIntervention",
+    "K42P01",
+    "Tinkerer",
+    "Bamboozle"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "K24P01"
+    ],
+    "K42P01": [
+     "K26P02"
+    ],
+    "Tinkerer": [
+     "BBQAndChilli"
+    ],
+    "Bamboozle": []
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Bamboozle helps you block strong windows in places like shack to force Survivors to drop pallets.",
+    "With Tinkerer (or similar), you keep an eye on the gens and use Turn Back The Clock to keep them damaged."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Info & Slowdown Build",
+   "killer": "268435458",
+   "perks": [
+    "K24P01",
+    "BBQAndChilli",
+    "pop_goes_the_weasel",
+    "K34P01"
+   ],
+   "alts": {
+    "K24P01": [],
+    "BBQAndChilli": [],
+    "pop_goes_the_weasel": [
+     "K35P03"
+    ],
+    "K34P01": [
+     "Bamboozle",
+     "K43P02"
+    ]
+   },
+   "notas": [
+    "Lethal & BBQ guide you throughout the match.",
+    "The other perks provide simple, effective slowdown."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "All-Hex Control Build",
+   "killer": "268435458",
+   "perks": [
+    "Hex_Ruin",
+    "K42P03",
+    "HexUndying",
+    "K23P02"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "K42P03": [],
+    "HexUndying": [
+     "K37P03"
+    ],
+    "K23P02": [
+     "Bamboozle"
+    ]
+   },
+   "notas": [
+    "Ruin and Hive Mind allow to passively monitor & regress generators across the map.",
+    "Crowd Control will also help with windows and keeping Survivors busy. Swap to Bamboozle if you prefer it."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435458",
+   "perks": [
+    "K25P01",
+    "Tinkerer",
+    "Enduring",
+    "Whispers"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Tinkerer": [],
+    "Enduring": [
+     "K25P02"
+    ],
+    "Whispers": [
+     "Spies_From_The_Shadows",
+     "NurseCalling"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "You can use your chainsaw mobility around the map and keep a close eye to see when Whispers activates to know that you're getting close to someone."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435459",
+   "perks": [
+    "K24P01",
+    "BBQAndChilli",
+    "pop_goes_the_weasel",
+    "K44P03"
+   ],
+   "alts": {
+    "K24P01": [
+     "CorruptIntervention",
+     "K35P02"
+    ],
+    "BBQAndChilli": [
+     "K33P03",
+     "Tinkerer"
+    ],
+    "pop_goes_the_weasel": [
+     "K24P03",
+     "K35P03"
+    ],
+    "K44P03": [
+     "Predator",
+     "K30P01"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Focuses on damaging generators and inflicting very heavy regression after each hook.",
+    "Try the other builds if you want something more \"automatic\" with less gen kicking involved!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Scourge Build",
+   "killer": "268435459",
+   "perks": [
+    "K26P02",
+    "K27P01",
+    "K38P02",
+    "K26P01"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K27P01": [
+     "HangmansTrick"
+    ],
+    "K38P02": [
+     "Agitation"
+    ],
+    "K26P01": [
+     "K25P03",
+     "DeadMansSwitch",
+     "K24P01"
+    ]
+   },
+   "notas": [
+    "Trigger strong regression and powerful info when using Scourge Hooks.",
+    "Jagged Compass (or Agitation) can help make sure you always have a Scourge Hook available somewhere.",
+    "The final perk just helps slow things down further or to help you find people at the start (Lethal Pursuer)."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex Control Build",
+   "killer": "268435459",
+   "perks": [
+    "K24P01",
+    "K42P03",
+    "Hex_Ruin",
+    "HexUndying"
+   ],
+   "alts": {
+    "K24P01": [
+     "HexRetribution"
+    ],
+    "K42P03": [],
+    "Hex_Ruin": [
+     "ThrillingTremors",
+     "Discordance"
+    ],
+    "HexUndying": [
+     "K37P03"
+    ]
+   },
+   "notas": [
+    "Lethal guides you at the start and Hive Mind will keep you bothering the most progressed gens for a while.",
+    "Cleansing totems is time-consuming and dangerous but ignoring them can be deadly for Survivors."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435459",
+   "perks": [
+    "K25P01",
+    "NurseCalling",
+    "Spies_From_The_Shadows",
+    "K25P03"
+   ],
+   "alts": {
+    "K25P01": [],
+    "NurseCalling": [],
+    "Spies_From_The_Shadows": [
+     "Bitter_Murmur",
+     "Tinkerer",
+     "Predator"
+    ],
+    "K25P03": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Consider unlocking Predator from The Wraith as soon as possible, as it is a very powerful tool on Nurse. Tinkerer from The Hillbilly is also a great choice to keep an eye on generators."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435463",
+   "perks": [
+    "CorruptIntervention",
+    "K28P02",
+    "K30P01",
+    "K44P03"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K28P02": [
+     "BBQAndChilli",
+     "K33P01"
+    ],
+    "K30P01": [
+     "Enduring",
+     "Bitter_Murmur",
+     "K22P02"
+    ],
+    "K44P03": [
+     "pop_goes_the_weasel",
+     "K27P02",
+     "K24P03"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Darkness Reveled might reveal Survivors briefly after reloading from a locker. You might event want to open lockers at the start of the game to help you quickly find someone early!",
+    "Your other perks allow to damage generators when the situation calls for it and possibly find other people around them."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Reliable Scourge Build",
+   "killer": "268435463",
+   "perks": [
+    "K38P02",
+    "K26P02",
+    "K27P01",
+    "K42P01"
+   ],
+   "alts": {
+    "K38P02": [
+     "BBQAndChilli",
+     "Agitation"
+    ],
+    "K26P02": [],
+    "K27P01": [
+     "K24P01"
+    ],
+    "K42P01": [
+     "K25P03",
+     "HangmansTrick",
+     "Hex_Ruin"
+    ]
+   },
+   "notas": [
+    "Your perks will passively damage the most progressed gen (and highlight it) while also revealing auras of Survivors after each unhook.",
+    "As you head towards Survivors, you can damage available generators without wasting time using \"Turn Back The Clock\". The alternatives are fine too!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Aura Build",
+   "killer": "268435463",
+   "perks": [
+    "K24P01",
+    "BBQAndChilli",
+    "Gearhead",
+    "K23P03"
+   ],
+   "alts": {
+    "K24P01": [],
+    "BBQAndChilli": [
+     "Bitter_Murmur"
+    ],
+    "Gearhead": [
+     "ImAllEars",
+     "Bitter_Murmur"
+    ],
+    "K23P03": [
+     "K25P01"
+    ]
+   },
+   "notas": [
+    "A build focused around revealing Survivors throughout the match.",
+    "Don't forget that Lethal Pursuer will also extend the duration of your aura-reading add-on, the purple Glowing Concoction!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435463",
+   "perks": [
+    "K25P01",
+    "Hex_HuntressLullaby",
+    "Bitter_Murmur",
+    "Spies_From_The_Shadows"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Hex_HuntressLullaby": [
+     "K25P03",
+     "Tinkerer",
+     "Enduring"
+    ],
+    "Bitter_Murmur": [
+     "NurseCalling",
+     "Predator"
+    ],
+    "Spies_From_The_Shadows": [
+     "Whispers"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Hex: Huntress Lullaby will become quite annoying after getting some hooks, but its strength is largely based on how experienced your opponents are. If you're not a complete beginner, try one of the alternative perks instead.",
+    "Your 4th perk will help direct you towards Survivor. \"Spies From The Shadows\" is very easy to use but \"Whispers\" is a great alternative if you learn how to use it. Feel free to switch to a better info perk such as Barbecue & Chili when you unlock it."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435461",
+   "perks": [
+    "K24P01",
+    "K42P03",
+    "Hex_Ruin",
+    "HexUndying"
+   ],
+   "alts": {
+    "K24P01": [],
+    "K42P03": [
+     "HexRetribution",
+     "Tinkerer",
+     "BBQAndChilli"
+    ],
+    "Hex_Ruin": [],
+    "HexUndying": [
+     "K37P03"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a safe choice if you've got these perks unlocked.",
+    "With Lethal Pursuer, you'll have a really easy time stalking and/or ambushing your first target. Remember where everyone went and try to disrupt several of them when you activate Evil Within.",
+    "Ruin and Hive Mind allow to passively monitor & regress generators across the map."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen Surveillance Build",
+   "killer": "268435461",
+   "perks": [
+    "K26P02",
+    "K42P01",
+    "Surveillance",
+    "Bamboozle"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K42P01": [
+     "Hex_Ruin"
+    ],
+    "Surveillance": [
+     "BBQAndChilli",
+     "Tinkerer"
+    ],
+    "Bamboozle": [
+     "Agitation",
+     "NurseCalling",
+     "K23P03"
+    ]
+   },
+   "notas": [
+    "Your first two perks passively damage and regress generators, while Surveillance highlights them for you.",
+    "Don't forget to check which generator changes color after each trigger of Pain Resonance!",
+    "Your final perk is a flexible pick, use whatever you like!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Obsession Roulette",
+   "killer": "268435461",
+   "perks": [
+    "K34P02",
+    "FurtiveChase",
+    "Nemesis",
+    "SpiritFury"
+   ],
+   "alts": {
+    "K34P02": [],
+    "FurtiveChase": [],
+    "Nemesis": [],
+    "SpiritFury": [
+     "K23P03"
+    ]
+   },
+   "notas": [
+    "Hooking a Survivor highlights the Obsession (or switches it), debuffs them, and gives you haste to possibly down them very fast. ",
+    "Spirit Fury is easy to activate (since your EW attack breaks pallets) and works great with Myers' basekit shorter stun time (outside of Stalker mode).",
+    "This build is best used with the iridescent Judith's Tombstone to constantly reset the EW mode's timer."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435461",
+   "perks": [
+    "K25P01",
+    "K25P03",
+    "Whispers",
+    "K25P02"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K25P03": [
+     "Tinkerer",
+     "NurseCalling",
+     "Brutal_Strength"
+    ],
+    "Whispers": [
+     "Spies_From_The_Shadows",
+     "Bitter_Murmur"
+    ],
+    "K25P02": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Move around the map quickly in Pursuer mode and quickly switch to Stalker mode when you notice your perk \"Whispers\" activates. This is a really efficient way to find Survivors and only use the slower stealth form when necessary!",
+    "If you'd prefer a simpler info perk, \"Spies from the Shadows\" is also a good alternative!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435460",
+   "perks": [
+    "CorruptIntervention",
+    "K25P01",
+    "Unrelenting",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K25P01": [
+     "K26P01"
+    ],
+    "Unrelenting": [
+     "Sloppy_Butcher"
+    ],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex-Oriented Build",
+   "killer": "268435460",
+   "perks": [
+    "Hex_Ruin",
+    "HexBloodFavor",
+    "HexUndying",
+    "Sloppy_Butcher"
+   ],
+   "alts": {
+    "Hex_Ruin": [
+     "K37P01"
+    ],
+    "HexBloodFavor": [],
+    "HexUndying": [
+     "Hex_HauntedGround"
+    ],
+    "Sloppy_Butcher": [
+     "Surge",
+     "K37P03"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Instadown Starstruck Build",
+   "killer": "268435460",
+   "perks": [
+    "Agitation",
+    "K26P02",
+    "K23P01",
+    "K26P01"
+   ],
+   "alts": {
+    "Agitation": [
+     "K41P01"
+    ],
+    "K26P02": [],
+    "K23P01": [
+     "K38P02"
+    ],
+    "K26P01": [
+     "K22P03"
+    ]
+   },
+   "notas": [
+    "Agitation allows you to reach critical hooks, basement or simply spread your bigger TR around the map with Starstruck."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435460",
+   "perks": [
+    "K25P01",
+    "Hex_Ruin",
+    "Sloppy_Butcher",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Hex_Ruin": [
+     "K25P02"
+    ],
+    "Sloppy_Butcher": [],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Be sure to trap routes near exit gates when you're about to reach the endgame! NOED will often catch Survivors by surprise."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435462",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K27P03",
+    "K33P02"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K26P02": [
+     "K24P03"
+    ],
+    "K27P03": [
+     "DeadMansSwitch"
+    ],
+    "K33P02": [
+     "Sloppy_Butcher",
+     "No_One_Escapes_Death"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Your slowdown perks work great in tandem with the interruptions and stall from your madness.",
+    "Rapid Brutality makes Doctor makes the second half of the chase much shorter, reducing the distance you normally lose when you need to use your shock.",
+    "Other perks can replace Rapid if you want something simpler!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen Damage Build",
+   "killer": "268435462",
+   "perks": [
+    "Surge",
+    "ThrillingTremors",
+    "K42P01",
+    "Discordance"
+   ],
+   "alts": {
+    "Surge": [],
+    "ThrillingTremors": [],
+    "K42P01": [],
+    "Discordance": [
+     "Sloppy_Butcher",
+     "K33P02"
+    ]
+   },
+   "notas": [
+    "Surge damages nearby gens after a down, and Thrilling will point out the best being done when picking up.",
+    "After the hook, you can use TBTC to damage a generator as you transition into the next chase.",
+    "The final perk can be anything you want; extra info, anti-heal or chase tool."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex Skillcheck Build",
+   "killer": "268435462",
+   "perks": [
+    "Hex_Ruin",
+    "K42P03",
+    "Hex_HuntressLullaby",
+    "K27P03"
+   ],
+   "alts": {
+    "Hex_Ruin": [
+     "Hex_HuntressLullaby"
+    ],
+    "K42P03": [],
+    "Hex_HuntressLullaby": [
+     "K37P03",
+     "Hex_Thrill_Of_The_Hunt"
+    ],
+    "K27P03": []
+   },
+   "notas": [
+    "Your hexes provide info on gen progress and makes skill checks very punishing if you choose to Huntress Lullaby.",
+    "Try to prioritize putting all Survivors into at least Madness Tier 1 to make the skill-checks from Merciless Storm much harder to deal with.",
+    "Remember, using your Blast interrupts and resets totem cleansing!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435462",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "Unrelenting",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [
+     "GeneratorOvercharge"
+    ],
+    "Sloppy_Butcher": [],
+    "Unrelenting": [
+     "K25P02"
+    ],
+    "No_One_Escapes_Death": [
+     "Brutal_Strength"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "One of the alternative suggested perks is Hex: Fortune's Fool (also known as Hex: Plaything). Despite making Survivors oblivious to your terror radius, your blast will still affect them, so don't worry!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435464",
+   "perks": [
+    "CorruptIntervention",
+    "K42P01",
+    "BBQAndChilli",
+    "Bamboozle"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K42P01": [
+     "K25P01",
+     "K23P03"
+    ],
+    "BBQAndChilli": [
+     "Tinkerer"
+    ],
+    "Bamboozle": [
+     "K23P02"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Kick Stealth Build",
+   "killer": "268435464",
+   "perks": [
+    "K35P02",
+    "K30P01",
+    "K44P03",
+    "Bamboozle"
+   ],
+   "alts": {
+    "K35P02": [
+     "TrailofTorment",
+     "K32P03"
+    ],
+    "K30P01": [
+     "K22P02",
+     "Tinkerer"
+    ],
+    "K44P03": [
+     "pop_goes_the_weasel"
+    ],
+    "Bamboozle": [
+     "K23P02",
+     "FireUp",
+     "BBQAndChilli"
+    ]
+   },
+   "notas": [
+    "Simple build that activates many powerful effects upon generator kicks.",
+    "Use the stealth gained from Unforeseen (or similar perks) to catch someone by surprise after each gen kick."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex Based Build",
+   "killer": "268435464",
+   "perks": [
+    "Hex_Ruin",
+    "K23P02",
+    "HexUndying",
+    "K37P03"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "K23P02": [
+     "Bamboozle",
+     "BBQAndChilli",
+     "Hex_Devour_Hope"
+    ],
+    "HexUndying": [
+     "K25P02"
+    ],
+    "K37P03": [
+     "BoonDestroyer"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435464",
+   "perks": [
+    "K25P01",
+    "K25P02",
+    "BBQAndChilli",
+    "Spies_From_The_Shadows"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K25P02": [
+     "Tinkerer"
+    ],
+    "BBQAndChilli": [
+     "Spies_From_The_Shadows"
+    ],
+    "Spies_From_The_Shadows": [
+     "Whispers",
+     "Enduring",
+     "Hex_Thrill_Of_The_Hunt",
+     "BoonDestroyer"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Fortune's Fool will create new totems each time you hook a new Survivor that will apply a permanent Oblivious effect to them, making them quite vulnerable to future ambushes. Your fourth perk can help keep these totems alive for longer.",
+    "Alternatively, try learning how to use Whispers. It can be a very useful tool to get you first chases started."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435465",
+   "perks": [
+    "ThrillingTremors",
+    "K42P01",
+    "Surge",
+    "K22P03"
+   ],
+   "alts": {
+    "ThrillingTremors": [
+     "Tinkerer"
+    ],
+    "K42P01": [],
+    "Surge": [
+     "K35P03",
+     "pop_goes_the_weasel"
+    ],
+    "K22P03": [
+     "CorruptIntervention",
+     "Enduring",
+     "K41P01"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Your first three perks are the foundation of this build; damage gens around you when downing someone, reveal which gens are being worked on when you pick them up and quickly damage the gen after you teleport to it afterwards.",
+    "You could always switch out your 2nd and 3rd perk for ones that require you to actively kick the generator (such as Undone or Pop). This approach is a bit slower but hits gens even harder.",
+    "Your 4th perk is a flexible pick, but something that helps in chase could be appropriate!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Pallet Removal Build",
+   "killer": "268435465",
+   "perks": [
+    "CorruptIntervention",
+    "Brutal_Strength",
+    "FireUp",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "K25P01"
+    ],
+    "Brutal_Strength": [
+     "DragonsGrip"
+    ],
+    "FireUp": [],
+    "No_One_Escapes_Death": [
+     "K40P01"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Aggressive Scourge Build",
+   "killer": "268435465",
+   "perks": [
+    "K26P02",
+    "Monstrous_Shrine",
+    "K38P02",
+    "K33P02"
+   ],
+   "alts": {
+    "K26P02": [
+     "Hex_Ruin",
+     "Surge"
+    ],
+    "Monstrous_Shrine": [],
+    "K38P02": [],
+    "K33P02": [
+     "Enduring",
+     "Bamboozle"
+    ]
+   },
+   "notas": [
+    "After hooking a Survivor on a Scourge Hook, the most progressed gen will be revealed (and possibly take damage). Teleport there and start your next chase quickly!",
+    "With \"Rapid Brutality\", you will be unexpectedly fast to catch to a Survivor after the initial hit. Feel free to switch it for another chase perk if you'd prefer."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435465",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "RememberMe",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "Tinkerer",
+     "Monstrous_Shrine"
+    ],
+    "RememberMe": [
+     "Unrelenting"
+    ],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Remember Me + NOED will make the endgame very volatile, especially if you manage to eliminate the Obsession ahead of time!",
+    "Sloppy Butcher is a decent source of slowdown, but you might want to replace it for some gen info perk to help you know where to teleport."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435466",
+   "perks": [
+    "CorruptIntervention",
+    "pop_goes_the_weasel",
+    "K40P01",
+    "Tinkerer"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "pop_goes_the_weasel": [
+     "K44P03"
+    ],
+    "K40P01": [
+     "K32P03",
+     "Brutal_Strength",
+     "K30P01"
+    ],
+    "Tinkerer": [
+     "BBQAndChilli"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Chase & Slowdown Mix",
+   "killer": "268435466",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K22P03",
+    "Enduring"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K26P02": [],
+    "K22P03": [],
+    "Enduring": []
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Strong Hex Build",
+   "killer": "268435466",
+   "perks": [
+    "K42P03",
+    "K30P02",
+    "Hex_Ruin",
+    "K37P03"
+   ],
+   "alts": {
+    "K42P03": [],
+    "K30P02": [],
+    "Hex_Ruin": [
+     "Hex_Devour_Hope",
+     "Hex_The_Third_Seal"
+    ],
+    "K37P03": [
+     "K25P02"
+    ]
+   },
+   "notas": [
+    "A build meant to overwhelm Survivors with many totems. Hex: Face the Darkness will occasionally make Survivors scream, interrupting their Jigsaw box searches.",
+    "This build is particularly nasty with add-ons that extend the search time of Jigsaw boxes."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435466",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "K25P02",
+    "Spies_From_The_Shadows"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "K25P03"
+    ],
+    "K25P02": [
+     "Tinkerer"
+    ],
+    "Spies_From_The_Shadows": [
+     "No_One_Escapes_Death",
+     "Whispers"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435467",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K22P03",
+    "K33P02"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "Discordance",
+     "Surge"
+    ],
+    "K26P02": [
+     "pop_goes_the_weasel"
+    ],
+    "K22P03": [
+     "K33P02"
+    ],
+    "K33P02": [
+     "Surge",
+     "ZanshinTactics"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Compromised Gen Build",
+   "killer": "268435467",
+   "perks": [
+    "K40P01",
+    "K32P03",
+    "CorruptIntervention",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K40P01": [
+     "Unrelenting"
+    ],
+    "K32P03": [
+     "K32P03"
+    ],
+    "CorruptIntervention": [
+     "Discordance",
+     "K24P01"
+    ],
+    "No_One_Escapes_Death": [
+     "pop_goes_the_weasel"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Scourge Slowdown Build",
+   "killer": "268435467",
+   "perks": [
+    "K25P03",
+    "K38P02",
+    "K26P02",
+    "Surge"
+   ],
+   "alts": {
+    "K25P03": [
+     "Agitation",
+     "K33P02"
+    ],
+    "K38P02": [],
+    "K26P02": [
+     "Dying_Light",
+     "Discordance"
+    ],
+    "Surge": [
+     "K25P01",
+     "Hex_Ruin"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435467",
+   "perks": [
+    "pop_goes_the_weasel",
+    "K25P01",
+    "Sloppy_Butcher",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "pop_goes_the_weasel": [],
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "Tinkerer",
+     "Spies_From_The_Shadows"
+    ],
+    "No_One_Escapes_Death": [
+     "Unrelenting"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "A very aggressive build with tons of slowdown and endgame potential but little information. Feel free to swap in an information perk if you find yourself struggling to locate Survivors.",
+    "Pop Goes the Weasel allows you to damage gens even more than usual after performing a hook action. It has bad synergy with No Holds Barred since you can't kick a blocked gen, but they're still worth bringing together."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435468",
+   "perks": [
+    "CorruptIntervention",
+    "pop_goes_the_weasel",
+    "K44P03",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "pop_goes_the_weasel": [
+     "K24P03"
+    ],
+    "K44P03": [
+     "K27P02"
+    ],
+    "BBQAndChilli": [
+     "K30P01",
+     "K26P02"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Focuses extremely heavy on slowdown. If you don't need the info from your 4th perk, you could slap another slowdown perk on top of this already stacked build for massive regression."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Aggressive Instadown Build",
+   "killer": "268435468",
+   "perks": [
+    "K23P01",
+    "K26P02",
+    "Agitation",
+    "Surge"
+   ],
+   "alts": {
+    "K23P01": [
+     "K41P01"
+    ],
+    "K26P02": [],
+    "Agitation": [
+     "ThrillingTremors",
+     "K38P02"
+    ],
+    "Surge": [
+     "Hex_Ruin"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Full-Hex Build",
+   "killer": "268435468",
+   "perks": [
+    "Hex_HauntedGround",
+    "Hex_Ruin",
+    "HexUndying",
+    "K42P03"
+   ],
+   "alts": {
+    "Hex_HauntedGround": [
+     "Hex_Devour_Hope"
+    ],
+    "Hex_Ruin": [],
+    "HexUndying": [
+     "BoonDestroyer",
+     "Hex_The_Third_Seal"
+    ],
+    "K42P03": [
+     "HexBloodFavor",
+     "BBQAndChilli"
+    ]
+   },
+   "notas": [
+    "Gens keep regressing anytime someone lets go of them, making it easier to track Survivors near gens even while phasing.",
+    "After your first hook, you will have perfect information on what gens are being done with Hex: Hivemind. Cleansing any totem will require extra time and become very risky with Haunted Ground."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435468",
+   "perks": [
+    "K25P01",
+    "Spies_From_The_Shadows",
+    "Sloppy_Butcher",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [
+     "K25P02"
+    ],
+    "Spies_From_The_Shadows": [],
+    "Sloppy_Butcher": [
+     "K25P03"
+    ],
+    "No_One_Escapes_Death": [
+     "NurseCalling",
+     "Unrelenting",
+     "Save_The_Best_For_Last"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435469",
+   "perks": [
+    "Surge",
+    "Hex_Ruin",
+    "K26P02",
+    "Surveillance"
+   ],
+   "alts": {
+    "Surge": [],
+    "Hex_Ruin": [
+     "K42P01"
+    ],
+    "K26P02": [],
+    "Surveillance": [
+     "BBQAndChilli",
+     "K24P01"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Having multiple regression perks ensures a constant stream of information with Surveillance.",
+    "If Hex: Ruin is still up, Survivors letting go of a gen for even a moment will give themselves away when the generator glows white.",
+    "Look for a generator changing color after each Pain Res hook to have a good idea of where to go next."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Focused Build",
+   "killer": "268435469",
+   "perks": [
+    "K22P03",
+    "K40P01",
+    "K44P03",
+    "Discordance"
+   ],
+   "alts": {
+    "K22P03": [
+     "Bamboozle",
+     "Enduring"
+    ],
+    "K40P01": [
+     "K24P03",
+     "K30P01"
+    ],
+    "K44P03": [
+     "pop_goes_the_weasel"
+    ],
+    "Discordance": [
+     "K24P01",
+     "Tinkerer"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Accessible Simple Build",
+   "killer": "268435469",
+   "perks": [
+    "ThrillingTremors",
+    "pop_goes_the_weasel",
+    "Bamboozle",
+    "ImAllEars"
+   ],
+   "alts": {
+    "ThrillingTremors": [
+     "Tinkerer",
+     "Discordance"
+    ],
+    "pop_goes_the_weasel": [
+     "K25P01",
+     "Monstrous_Shrine"
+    ],
+    "Bamboozle": [
+     "Enduring"
+    ],
+    "ImAllEars": [
+     "K22P03",
+     "Thanatophobia",
+     "Play_With_Your_Food"
+    ]
+   },
+   "notas": [
+    "This build can be put together only with points from The Clown & The Ghost Face as well as the free Killers.",
+    "Don't have a particular perk? Try one of the many suggested alternatives."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435469",
+   "perks": [
+    "K25P01",
+    "Discordance",
+    "K25P03",
+    "Monstrous_Shrine"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Discordance": [
+     "Spies_From_The_Shadows"
+    ],
+    "K25P03": [
+     "Enduring",
+     "Play_With_Your_Food"
+    ],
+    "Monstrous_Shrine": [
+     "Thanatophobia",
+     "Brutal_Strength",
+     "Tinkerer"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "This build really benefits from some of the perks from the 5 free Killers, so feel free to swap some of them in!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435470",
+   "perks": [
+    "K24P01",
+    "K42P01",
+    "K26P02",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "K24P01": [
+     "CorruptIntervention",
+     "Discordance"
+    ],
+    "K42P01": [],
+    "K26P02": [
+     "K35P03",
+     "K44P03"
+    ],
+    "BBQAndChilli": [
+     "Tinkerer",
+     "ThrillingTremors"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Try this or the generic \"Divide & Conquer\" build for great results!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex Build",
+   "killer": "268435470",
+   "perks": [
+    "Hex_Ruin",
+    "K42P03",
+    "HexUndying",
+    "HexRetribution"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "K42P03": [
+     "Hex_Devour_Hope",
+     "K23P02"
+    ],
+    "HexUndying": [
+     "Hex_Thrill_Of_The_Hunt",
+     "BoonDestroyer"
+    ],
+    "HexRetribution": [
+     "K37P03"
+    ]
+   },
+   "notas": [
+    "Hexes provide strong effects and with Retribution, you'll see everyone's aura anytime one of them is cleansed. Dominance is a great alternative that will block totems for a while.",
+    "You can then drink from a fountain and go into a massive damaging spree.",
+    "Remember, interacting with totems makes Survivors Oblivious (from Retribution), you can sometimes ambush them before or even after a totem cleanse!",
+    "Don't forget to puke on totems when possible (even blocked ones)!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435470",
+   "perks": [
+    "CorruptIntervention",
+    "K25P01",
+    "Spies_From_The_Shadows",
+    "Play_With_Your_Food"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K25P01": [],
+    "Spies_From_The_Shadows": [
+     "Tinkerer",
+     "InfectiousFright"
+    ],
+    "Play_With_Your_Food": [
+     "Thanatophobia",
+     "DarkDevotion",
+     "K25P02"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "\"See How They Run\" (also known as \"Play With Your Food\") can be a great tool to get a down once several Survivors have become infected and injured."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "leth",
+   "killer": "268435470",
+   "perks": [
+    "K24P01",
+    "K27P01",
+    "K26P02",
+    "K38P02"
+   ],
+   "alts": {
+    "K24P01": [],
+    "K27P01": [
+     "Bitter_Murmur",
+     "BBQAndChilli",
+     "Tinkerer"
+    ],
+    "K26P02": [],
+    "K38P02": [
+     "Agitation"
+    ]
+   },
+   "notas": [
+    "Use your first perk to guarantee some infections on Survivors early and get them injured down the line.",
+    "Your second perk gives you information when they don't expect it, so time drinking from your fountains perfectly and take advantage of it."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435471",
+   "perks": [
+    "K24P01",
+    "K42P01",
+    "ThrillingTremors",
+    "Surge"
+   ],
+   "alts": {
+    "K24P01": [
+     "CorruptIntervention",
+     "Discordance"
+    ],
+    "K42P01": [],
+    "ThrillingTremors": [
+     "BBQAndChilli",
+     "Bitter_Murmur"
+    ],
+    "Surge": [
+     "Sloppy_Butcher"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Super Simple Chase Build",
+   "killer": "268435471",
+   "perks": [
+    "Enduring",
+    "SpiritFury",
+    "BBQAndChilli",
+    "K23P03"
+   ],
+   "alts": {
+    "Enduring": [],
+    "SpiritFury": [
+     "Sloppy_Butcher"
+    ],
+    "BBQAndChilli": [
+     "NurseCalling",
+     "ThrillingTremors",
+     "Whispers"
+    ],
+    "K23P03": [
+     "Surge",
+     "K25P01"
+    ]
+   },
+   "notas": [
+    "With Enduring and Spirit Fury, you can bulldoze through all pallets and eventually break them automatically without slowing down much.",
+    "Not the best or most sophisticated build, but its simplicity is nice."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Info Build",
+   "killer": "268435471",
+   "perks": [
+    "Hex_Ruin",
+    "K26P02",
+    "Surge",
+    "Surveillance"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "K26P02": [],
+    "Surge": [
+     "K26P01"
+    ],
+    "Surveillance": [
+     "Discordance"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435471",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "ThrillingTremors",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [],
+    "ThrillingTremors": [
+     "Spies_From_The_Shadows"
+    ],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Thrilling Tremors lets you see which gens are being worked on after you pick someone up (the unblocked ones!). Good way to know where to pressure next."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435472",
+   "perks": [
+    "CorruptIntervention",
+    "K44P03",
+    "K32P03",
+    "K22P03"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "K24P01"
+    ],
+    "K44P03": [
+     "pop_goes_the_weasel"
+    ],
+    "K32P03": [
+     "K30P01",
+     "K24P03"
+    ],
+    "K22P03": [
+     "Bamboozle",
+     "Enduring"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Coup de Grâce seems like a counter-intuitive choice, but it's a great tool for newer players to deal with round loops where the Demogorgon's shred is typically useless. Advanced players might want to swap it for something else.",
+    "You can activate portals nearby if you want to make sure that a generator keeps regressing after kicking it with your gen-related perks."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Simple Well-Rounded Build",
+   "killer": "268435472",
+   "perks": [
+    "CorruptIntervention",
+    "BBQAndChilli",
+    "Enduring",
+    "K42P01"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "K24P01",
+     "Discordance"
+    ],
+    "BBQAndChilli": [
+     "ThrillingTremors",
+     "K26P01"
+    ],
+    "Enduring": [
+     "K29P01"
+    ],
+    "K42P01": [
+     "K23P03"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hybrid Hex Build",
+   "killer": "268435472",
+   "perks": [
+    "K42P03",
+    "K42P01",
+    "Hex_Devour_Hope",
+    "HexUndying"
+   ],
+   "alts": {
+    "K42P03": [
+     "Tinkerer",
+     "BBQAndChilli",
+     "ThrillingTremors"
+    ],
+    "K42P01": [],
+    "Hex_Devour_Hope": [],
+    "HexUndying": [
+     "K37P03"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435472",
+   "perks": [
+    "K25P01",
+    "Surge",
+    "K25P02",
+    "Whispers"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Surge": [
+     "NurseCalling"
+    ],
+    "K25P02": [],
+    "Whispers": [
+     "Sloppy_Butcher",
+     "Spies_From_The_Shadows"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Surge does not work when you down someone with a special attack, but it's still worth bringing. If near gens, prioritize downing with a basic attack if the situation allows it.",
+    "Learning to use Whispers can be really worth it on this Killer. You'll quickly figure out when you're getting close to a Survivor and it even works while using your portals!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435473",
+   "perks": [
+    "CorruptIntervention",
+    "Tinkerer",
+    "pop_goes_the_weasel",
+    "K35P02"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "Tinkerer": [
+     "BBQAndChilli",
+     "Play_With_Your_Food"
+    ],
+    "pop_goes_the_weasel": [
+     "K44P03"
+    ],
+    "K35P02": [
+     "K23P03",
+     "K24P03",
+     "TrailofTorment"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "With Tinkerer, you'll always have a plan B if you need to drop chase to ambush a generator before it's done.",
+    "Each generator kick will deal good regression and give you a chance to ambush someone else thanks to your fourth perk's stealth effect!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Constant Stealth Build",
+   "killer": "268435473",
+   "perks": [
+    "K42P02",
+    "CorruptIntervention",
+    "ThrillingTremors",
+    "K35P03"
+   ],
+   "alts": {
+    "K42P02": [],
+    "CorruptIntervention": [
+     "K25P01"
+    ],
+    "ThrillingTremors": [
+     "K26P01"
+    ],
+    "K35P03": [
+     "pop_goes_the_weasel",
+     "K22P03"
+    ]
+   },
+   "notas": [
+    "A variotion of the generic \"Stall & Stealth Build\" which works great on Oni."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Scourge Hook Build",
+   "killer": "268435473",
+   "perks": [
+    "K24P01",
+    "K26P02",
+    "BBQAndChilli",
+    "K26P01"
+   ],
+   "alts": {
+    "K24P01": [],
+    "K26P02": [],
+    "BBQAndChilli": [
+     "K38P02"
+    ],
+    "K26P01": [
+     "K38P02"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435473",
+   "perks": [
+    "K25P01",
+    "ZanshinTactics",
+    "K25P02",
+    "K25P03"
+   ],
+   "alts": {
+    "K25P01": [],
+    "ZanshinTactics": [
+     "Whispers",
+     "Spies_From_The_Shadows"
+    ],
+    "K25P02": [
+     "Tinkerer"
+    ],
+    "K25P03": [
+     "Sloppy_Butcher"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435474",
+   "perks": [
+    "CorruptIntervention",
+    "K44P03",
+    "K40P01",
+    "K23P03"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K44P03": [
+     "K30P01"
+    ],
+    "K40P01": [
+     "pop_goes_the_weasel",
+     "Surge"
+    ],
+    "K23P03": [
+     "No_One_Escapes_Death"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Disruption Build",
+   "killer": "268435474",
+   "perks": [
+    "K34P02",
+    "K26P01",
+    "DeadMansSwitch",
+    "K42P02"
+   ],
+   "alts": {
+    "K34P02": [
+     "BBQAndChilli",
+     "Gearhead"
+    ],
+    "K26P01": [],
+    "DeadMansSwitch": [],
+    "K42P02": [
+     "Surge",
+     "K25P01",
+     "Whispers"
+    ]
+   },
+   "notas": [
+    "A build based on disrupting Survivors and forcing them to waste time and move around the map thanks to the different effects from your perks.",
+    "Even if you notice your perks reveal someone from far away, you don't always have to act immediately. If you have a better option nearby for a quick chase, go for it instead."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Instadown Build",
+   "killer": "268435474",
+   "perks": [
+    "Agitation",
+    "K23P01",
+    "ThrillingTremors",
+    "K26P02"
+   ],
+   "alts": {
+    "Agitation": [
+     "K41P01"
+    ],
+    "K23P01": [],
+    "ThrillingTremors": [
+     "Surge"
+    ],
+    "K26P02": [
+     "K30P01"
+    ]
+   },
+   "notas": [
+    "Pick up a Survivor and aim for a Scourge Hook (or near a generator that's not blocked by Thrilling Tremors).",
+    "Starstruck will expose nearby Survivors. Keep in mind that they'll often try to make distance or hide, so be aggressive and confident in your patrol after each hook."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435474",
+   "perks": [
+    "K25P01",
+    "DeadMansSwitch",
+    "Gearhead",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "DeadMansSwitch": [],
+    "Gearhead": [
+     "Tinkerer"
+    ],
+    "No_One_Escapes_Death": [
+     "Sloppy_Butcher",
+     "Unrelenting"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435475",
+   "perks": [
+    "CorruptIntervention",
+    "K44P03",
+    "K30P01",
+    "K23P03"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K44P03": [
+     "K27P02",
+     "TrailofTorment",
+     "K35P02"
+    ],
+    "K30P01": [
+     "K24P03"
+    ],
+    "K23P03": [
+     "K37P01",
+     "No_One_Escapes_Death",
+     "Whispers"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Nowhere to Hide will reveal nearby Survivors after each generator kick. If there's nobody around, Lay Waste is almost guaranteed to regress it quite significantly."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex & Aura Build",
+   "killer": "268435475",
+   "perks": [
+    "Hex_Ruin",
+    "HexUndying",
+    "HexRetribution",
+    "K24P01"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "HexUndying": [],
+    "HexRetribution": [
+     "K37P03"
+    ],
+    "K24P01": [
+     "K23P03",
+     "K25P01",
+     "TrailofTorment"
+    ]
+   },
+   "notas": [
+    "Don't forget that you can quickly cover the space next to a totem with your trails. Any Survivor that attempts to cleanse will be immediately tormented, even if they were crouching before starting the animation. "
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Aggressive Aura Build",
+   "killer": "268435475",
+   "perks": [
+    "K24P01",
+    "ZanshinTactics",
+    "K26P02",
+    "K27P01"
+   ],
+   "alts": {
+    "K24P01": [],
+    "ZanshinTactics": [
+     "ImAllEars",
+     "Predator"
+    ],
+    "K26P02": [
+     "K25P01"
+    ],
+    "K27P01": [
+     "Bitter_Murmur",
+     "Whispers"
+    ]
+   },
+   "notas": [
+    "Don't have acess to the Scourge Hook perks in this build? Don't worry, the recommended alternative perks can also work pretty well!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435475",
+   "perks": [
+    "K25P01",
+    "TrailofTorment",
+    "Spies_From_The_Shadows",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "TrailofTorment": [],
+    "Spies_From_The_Shadows": [
+     "Tinkerer"
+    ],
+    "No_One_Escapes_Death": [
+     "Sloppy_Butcher"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435476",
+   "perks": [
+    "K26P02",
+    "K24P01",
+    "K42P01",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K24P01": [],
+    "K42P01": [],
+    "BBQAndChilli": [
+     "Agitation",
+     "Tinkerer"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Great info from BBQ and Lethal throughout the match.",
+    "Pain Res and TBTC will keep gens damaged with minimal downtime for you."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Aggressive Aura Build",
+   "killer": "268435476",
+   "perks": [
+    "K24P01",
+    "BBQAndChilli",
+    "K44P03",
+    "K30P01"
+   ],
+   "alts": {
+    "K24P01": [
+     "K24P03"
+    ],
+    "BBQAndChilli": [],
+    "K44P03": [
+     "pop_goes_the_weasel",
+     "K35P03"
+    ],
+    "K30P01": [
+     "Predator",
+     "Brutal_Strength",
+     "K24P03"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Heavy Slowdown Build",
+   "killer": "268435476",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K44P03",
+    "pop_goes_the_weasel"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K26P02": [
+     "K30P01",
+     "Tinkerer"
+    ],
+    "K44P03": [
+     "K24P03"
+    ],
+    "pop_goes_the_weasel": [
+     "BBQAndChilli",
+     "ThrillingTremors"
+    ]
+   },
+   "notas": [
+    "A build popularized by Momo and other Blight players going for consistent win streaks.",
+    "It stacks massive amounts of slowdown. Even if not all of it gets perfect value, it will still buy you a ton of time if your chases are on point.",
+    "Check out alternative perks if you want a more balanced build with more information perks intead."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435476",
+   "perks": [
+    "K25P01",
+    "DragonsGrip",
+    "HexUndying",
+    "K25P02"
+   ],
+   "alts": {
+    "K25P01": [],
+    "DragonsGrip": [
+     "Bitter_Murmur",
+     "Tinkerer"
+    ],
+    "HexUndying": [
+     "Spies_From_The_Shadows"
+    ],
+    "K25P02": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Hex: Undying on its own might seem odd, but its aura reveal ability is still quite useful even without other hex perks on top of it.",
+    "When you first hook someone, your other Hex perk will become active!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435477",
+   "perks": [
+    "CorruptIntervention",
+    "K42P01",
+    "K31P03",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "Discordance",
+     "K24P01"
+    ],
+    "K42P01": [
+     "K26P01",
+     "K35P03"
+    ],
+    "K31P03": [
+     "Sloppy_Butcher",
+     "K26P02",
+     "ForcedPenance"
+    ],
+    "BBQAndChilli": [
+     "ThrillingTremors"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Leverage is most useful if you notice Survivors don't have many medkits in the lobby!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Full Scourge Build",
+   "killer": "268435477",
+   "perks": [
+    "K26P02",
+    "K38P02",
+    "Monstrous_Shrine",
+    "HangmansTrick"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K38P02": [
+     "Agitation",
+     "BBQAndChilli"
+    ],
+    "Monstrous_Shrine": [
+     "K24P01"
+    ],
+    "HangmansTrick": [
+     "K27P01"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex Build",
+   "killer": "268435477",
+   "perks": [
+    "K22P03",
+    "Hex_Ruin",
+    "K37P01",
+    "HexUndying"
+   ],
+   "alts": {
+    "K22P03": [
+     "K24P01",
+     "K37P03"
+    ],
+    "Hex_Ruin": [],
+    "K37P01": [],
+    "HexUndying": [
+     "K26P03"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435477",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "K22P03",
+    "K25P02"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "K25P03"
+    ],
+    "K22P03": [
+     "NurseCalling",
+     "Agitation"
+    ],
+    "K25P02": [
+     "Tinkerer",
+     "Spies_From_The_Shadows",
+     "No_One_Escapes_Death"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435478",
+   "perks": [
+    "K24P01",
+    "Hex_Ruin",
+    "HexUndying",
+    "K42P03"
+   ],
+   "alts": {
+    "K24P01": [
+     "K37P03"
+    ],
+    "Hex_Ruin": [],
+    "HexUndying": [],
+    "K42P03": [
+     "K28P02"
+    ]
+   },
+   "notas": [
+    "Reliable build but hard to use or modify without  several specific perks. If you can't make this work with the perks that you've got unlocked, try one of the other builds instead!",
+    "A variation of the \"Easy-Info Hivemind\" build which works great on Trickster."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Scourge Build",
+   "killer": "268435478",
+   "perks": [
+    "K26P02",
+    "K38P02",
+    "K27P01",
+    "Agitation"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K38P02": [
+     "Agitation"
+    ],
+    "K27P01": [
+     "Agitation"
+    ],
+    "Agitation": [
+     "K26P01",
+     "K24P01"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Stealth Gen Build",
+   "killer": "268435478",
+   "perks": [
+    "ThrillingTremors",
+    "K42P01",
+    "K42P02",
+    "K25P01"
+   ],
+   "alts": {
+    "ThrillingTremors": [
+     "K26P01"
+    ],
+    "K42P01": [
+     "K35P03"
+    ],
+    "K42P02": [
+     "K35P02",
+     "Agitation",
+     "K25P02"
+    ],
+    "K25P01": [
+     "CorruptIntervention"
+    ]
+   },
+   "notas": [
+    "A build to help keep gens monitored and damaged but minimize the time spent doing so. It's a variation of the \"Stealth & Stall\" generic build.",
+    "Secret Project will trigger a long period of stealth anytime one of your perks blocks a generator, which will be pretty often.",
+    "To ensure maximum value, try to reload BEFORE you pick up and hook if you need to (as long as it's reasonable to do so)."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435478",
+   "perks": [
+    "K25P01",
+    "Spies_From_The_Shadows",
+    "No_One_Escapes_Death",
+    "K23P03"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Spies_From_The_Shadows": [
+     "K25P03",
+     "K23P02"
+    ],
+    "No_One_Escapes_Death": [
+     "NurseCalling",
+     "Agitation"
+    ],
+    "K23P03": [
+     "Tinkerer",
+     "Spies_From_The_Shadows",
+     "No_One_Escapes_Death"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435479",
+   "perks": [
+    "Hex_Ruin",
+    "K42P03",
+    "HexUndying",
+    "K37P03"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "K42P03": [],
+    "HexUndying": [
+     "K26P03",
+     "HexRetribution",
+     "Hex_HauntedGround"
+    ],
+    "K37P03": [
+     "Hex_Devour_Hope",
+     "HexRetribution",
+     "K42P02"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; it complements The Nemesis' strengths and weaknesses very well but it's very reliant on Hex perks and difficult to modify.",
+    "Ruin and Hive Mind automatically regress and reveal the most progressed gens to you. Make sure to contest these generators as much as possible!",
+    "Undying and Dominance will make it very tedious to get rid of the totems. The screams caused by Dominance can also alert your zombies!",
+    "If you don't have enough perks unlocked to make this work, try one of the other builds instead!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Easy & Accessible Build",
+   "killer": "268435479",
+   "perks": [
+    "CorruptIntervention",
+    "K24P01",
+    "K24P03",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "Bitter_Murmur"
+    ],
+    "K24P01": [],
+    "K24P03": [
+     "Hex_Ruin"
+    ],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Corrupt Intervention and Lethal might seem overkill, but they guarantee a strong early game which is key for Nemesis.",
+    "This build uses very few teachables from other characters and as such it is a great choice for newer players that might not have a lot of perks unlocked yet.",
+    "More advanced players might want to try some of the suggested alternative perks."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Multipurpose Build",
+   "killer": "268435479",
+   "perks": [
+    "K31P02",
+    "K26P02",
+    "DeadMansSwitch",
+    "Agitation"
+   ],
+   "alts": {
+    "K31P02": [
+     "Discordance"
+    ],
+    "K26P02": [],
+    "DeadMansSwitch": [
+     "Hex_Ruin"
+    ],
+    "Agitation": [
+     "Mindbreaker"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435479",
+   "perks": [
+    "K25P01",
+    "K24P03",
+    "K24P01",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [
+     "Bitter_Murmur",
+     "Spies_From_The_Shadows"
+    ],
+    "K24P03": [],
+    "K24P01": [],
+    "No_One_Escapes_Death": [
+     "K25P03"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Do not sleep on the idea of using \"Bitter Murmur\" alongside NOED to become a huge threat in the endgame."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435480",
+   "perks": [
+    "K26P02",
+    "K42P01",
+    "BBQAndChilli",
+    "K33P02"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K42P01": [],
+    "BBQAndChilli": [
+     "K24P01",
+     "Agitation",
+     "CorruptIntervention"
+    ],
+    "K33P02": [
+     "Brutal_Strength"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Info & Regression Build",
+   "killer": "268435480",
+   "perks": [
+    "K24P01",
+    "Surge",
+    "K26P02",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "K24P01": [],
+    "Surge": [
+     "Sloppy_Butcher",
+     "K33P02"
+    ],
+    "K26P02": [],
+    "BBQAndChilli": [
+     "K26P01"
+    ]
+   },
+   "notas": [
+    "Seeing everyone at the start of the match with Lethal Pursuer can allow you to deduce the spawn location of the box. Picking it up before the Survivors can be a huge advantage.",
+    "If you're not familiar with how it works, look up my video \"How to reliably find the box\" on YouTube (or any other guide that explains the box's spawn logic."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Agressive Chase Build",
+   "killer": "268435480",
+   "perks": [
+    "K33P02",
+    "Surge",
+    "K22P03",
+    "Discordance"
+   ],
+   "alts": {
+    "K33P02": [
+     "K39P01"
+    ],
+    "Surge": [],
+    "K22P03": [],
+    "Discordance": [
+     "CorruptIntervention",
+     "No_One_Escapes_Death"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435480",
+   "perks": [
+    "K25P01",
+    "K25P02",
+    "Sloppy_Butcher",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K25P02": [],
+    "Sloppy_Butcher": [
+     "K25P03"
+    ],
+    "No_One_Escapes_Death": [
+     "Brutal_Strength",
+     "Unrelenting"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435481",
+   "perks": [
+    "K24P01",
+    "K26P02",
+    "DeadMansSwitch",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "K24P01": [
+     "CorruptIntervention"
+    ],
+    "K26P02": [],
+    "DeadMansSwitch": [
+     "K27P01",
+     "K26P01"
+    ],
+    "BBQAndChilli": [
+     "Gearhead"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Use the info from Barbecue to harass Survivors away from generators, which will cause Dead Man's Switch to block it for a long time while you focus on nearer targets."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Aura Focused Build",
+   "killer": "268435481",
+   "perks": [
+    "K24P01",
+    "Predator",
+    "BBQAndChilli",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K24P01": [],
+    "Predator": [
+     "ZanshinTactics",
+     "Bitter_Murmur"
+    ],
+    "BBQAndChilli": [
+     "K26P01"
+    ],
+    "No_One_Escapes_Death": [
+     "InTheDark",
+     "DeadMansSwitch",
+     "K26P02"
+    ]
+   },
+   "notas": [
+    "This build shows you auras of Survivors at the start and after each hook.",
+    "With Predator, you can lose chase on purpose after an initial bird swarm. Survivors might not realize that they're still being targeted and fall victim to an easy follow-up bird attack."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "All-Hex Build",
+   "killer": "268435481",
+   "perks": [
+    "Hex_Ruin",
+    "K42P03",
+    "HexUndying",
+    "K37P01"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "K42P03": [],
+    "HexUndying": [
+     "HexRetribution"
+    ],
+    "K37P01": [
+     "BBQAndChilli"
+    ]
+   },
+   "notas": [
+    "Your perks regress generators and highlight the progress of them, making it very easy to constantly push Survivors away from them.",
+    "You need to find a good balance of disrupting Survivors and committing to a chase until it can be finished. Looking for whoever seems most vulnerable."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435481",
+   "perks": [
+    "K26P02",
+    "K26P01",
+    "Bitter_Murmur",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K26P01": [],
+    "Bitter_Murmur": [
+     "Tinkerer"
+    ],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435482",
+   "perks": [
+    "Hex_Ruin",
+    "HexUndying",
+    "Hex_HauntedGround",
+    "K37P03"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "HexUndying": [],
+    "Hex_HauntedGround": [
+     "K42P03",
+     "K26P03"
+    ],
+    "K37P03": []
+   },
+   "notas": [
+    "Reliable build focused around hexes; try other hexes if you want to modify it!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Kick Build",
+   "killer": "268435482",
+   "perks": [
+    "K44P03",
+    "DragonsGrip",
+    "K22P02",
+    "Discordance"
+   ],
+   "alts": {
+    "K44P03": [],
+    "DragonsGrip": [],
+    "K22P02": [
+     "K30P01",
+     "K24P03",
+     "K40P01"
+    ],
+    "Discordance": []
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Endgame Build",
+   "killer": "268435482",
+   "perks": [
+    "CorruptIntervention",
+    "K25P01",
+    "No_One_Escapes_Death",
+    "K22P03"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "RememberMe"
+    ],
+    "K25P01": [
+     "K23P03"
+    ],
+    "No_One_Escapes_Death": [],
+    "K22P03": [
+     "Spies_From_The_Shadows",
+     "Bitter_Murmur"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435482",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "K27P01",
+    "K27P03"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "K25P03"
+    ],
+    "K27P01": [
+     "Tinkerer"
+    ],
+    "K27P03": [
+     "Unrelenting"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435483",
+   "perks": [
+    "CorruptIntervention",
+    "Sloppy_Butcher",
+    "pop_goes_the_weasel",
+    "K42P01"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "K25P01",
+     "Discordance",
+     "K24P01"
+    ],
+    "Sloppy_Butcher": [
+     "K33P02"
+    ],
+    "pop_goes_the_weasel": [
+     "Surge"
+    ],
+    "K42P01": [
+     "Tinkerer",
+     "BBQAndChilli"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Pop and Turn Back The Clock allow you to damage multiple generators quickly after each hook. Since this build has little information, you will need to pay very close attention to which generators are being done. Luckily, Corrupt Intervention will help with that at the start.",
+    "You can swap one of the two generator-damaging perks for an info perk if you find it hard to locate Survivors with this build. Don't forget that Nightfall has built-in detection when you teleport around!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Aggressive Regression Build",
+   "killer": "268435483",
+   "perks": [
+    "K33P02",
+    "ThrillingTremors",
+    "K42P01",
+    "K26P02"
+   ],
+   "alts": {
+    "K33P02": [],
+    "ThrillingTremors": [],
+    "K42P01": [
+     "pop_goes_the_weasel"
+    ],
+    "K26P02": [
+     "Surge",
+     "Unrelenting"
+    ]
+   },
+   "notas": [
+    "Rapid Brutality gives you a noticeable speed boost after each basic attack. This still applies even if you're using your remnant. It will even help you carry Survivors slightly faster after you pick them up, making it easier to reach a Scourge Hook for Pain Resonance.",
+    "Pay attention to which gens get blocked as you pick up a Survivor thanks to Thrilling Tremors. You can then teleport nearby and immediately damage it from afar with Turn Back The Clock."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Stacked Hex Build",
+   "killer": "268435483",
+   "perks": [
+    "Hex_Ruin",
+    "K42P03",
+    "HexUndying",
+    "K37P03"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "K42P03": [
+     "BBQAndChilli",
+     "HexRetribution"
+    ],
+    "HexUndying": [
+     "K26P03"
+    ],
+    "K37P03": [
+     "Hex_HauntedGround",
+     "Hex_Devour_Hope"
+    ]
+   },
+   "notas": [
+    "Your hexes will keep Survivors busy so make sure you're constantly pressuring them out of gens. Hex: Hive Mind will literally tell you what gens require your attention as their aura gets darker. Other info perks can replace it."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435483",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "K28P02",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "K25P03"
+    ],
+    "K28P02": [
+     "Unrelenting"
+    ],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Open a locker at the start of the game to potentially find one or several Survivors. If you notice that they're about to lock a locker, you can teleport to it and sometimes grab them as they interact with it!",
+    "Unrelenting is also a very safe choice. It has the added benefit of making you recover fast after breaking a locked locker with a basic attack."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435484",
+   "perks": [
+    "CorruptIntervention",
+    "Brutal_Strength",
+    "K26P02",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "Brutal_Strength": [
+     "K42P01",
+     "K22P03",
+     "K43P02"
+    ],
+    "K26P02": [
+     "pop_goes_the_weasel"
+    ],
+    "BBQAndChilli": [
+     "Agitation"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Coup de Grâce is a great alternative to Brutal Strength if you're a newer player that struggles to use Wesker's power in round loops."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen Stealth Build",
+   "killer": "268435484",
+   "perks": [
+    "K42P02",
+    "CorruptIntervention",
+    "ThrillingTremors",
+    "K35P03"
+   ],
+   "alts": {
+    "K42P02": [
+     "K35P02"
+    ],
+    "CorruptIntervention": [
+     "K25P01"
+    ],
+    "ThrillingTremors": [
+     "K26P01"
+    ],
+    "K35P03": []
+   },
+   "notas": [
+    "A variation of the generic \"Stealth & Stall\" build which works particularly well on Wesker.",
+    "Add-ons that reveal Survivors that use sprays are particularly nasty with this build, since you'll often be much closer to them than they realize."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Kick Based Build",
+   "killer": "268435484",
+   "perks": [
+    "K35P02",
+    "pop_goes_the_weasel",
+    "K32P03",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K35P02": [
+     "K44P03"
+    ],
+    "pop_goes_the_weasel": [],
+    "K32P03": [],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435484",
+   "perks": [
+    "K25P01",
+    "K25P03",
+    "K25P02",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K25P03": [
+     "K29P02",
+     "Enduring"
+    ],
+    "K25P02": [],
+    "No_One_Escapes_Death": [
+     "Brutal_Strength"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435485",
+   "perks": [
+    "Hex_Ruin",
+    "Surge",
+    "K26P02",
+    "Surveillance"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "Surge": [
+     "HexUndying",
+     "K42P01"
+    ],
+    "K26P02": [],
+    "Surveillance": [
+     "Gearhead"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Aggressive Info Build",
+   "killer": "268435485",
+   "perks": [
+    "Discordance",
+    "Tinkerer",
+    "K22P03",
+    "K25P01"
+   ],
+   "alts": {
+    "Discordance": [
+     "No_One_Escapes_Death"
+    ],
+    "Tinkerer": [],
+    "K22P03": [
+     "Save_The_Best_For_Last"
+    ],
+    "K25P01": []
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Focused Build",
+   "killer": "268435485",
+   "perks": [
+    "ThrillingTremors",
+    "K32P03",
+    "K40P01",
+    "pop_goes_the_weasel"
+   ],
+   "alts": {
+    "ThrillingTremors": [
+     "Tinkerer",
+     "CorruptIntervention"
+    ],
+    "K32P03": [],
+    "K40P01": [],
+    "pop_goes_the_weasel": [
+     "K30P01"
+    ]
+   },
+   "notas": [
+    "Kick gens to pre-activate your powerful Compromised perks.",
+    "Using your guards doesn't triggers these perks, so use them to contest gens that are already compromised or to buy you time until you can get there yourself."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435485",
+   "perks": [
+    "K25P01",
+    "K30P01",
+    "Sloppy_Butcher",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K30P01": [],
+    "Sloppy_Butcher": [
+     "Unrelenting"
+    ],
+    "No_One_Escapes_Death": [
+     "Spies_From_The_Shadows",
+     "K30P03"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435486",
+   "perks": [
+    "CorruptIntervention",
+    "K42P01",
+    "BBQAndChilli",
+    "InTheDark"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K42P01": [
+     "K26P02"
+    ],
+    "BBQAndChilli": [],
+    "InTheDark": [
+     "K22P03",
+     "No_One_Escapes_Death"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Knock Out will heavily punish anyone leaving a pallet after dropping it; your drones will punish them if they stay."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Heavy Slowdown Build",
+   "killer": "268435486",
+   "perks": [
+    "CorruptIntervention",
+    "K44P03",
+    "K24P03",
+    "K22P03"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K44P03": [],
+    "K24P03": [
+     "K35P03"
+    ],
+    "K22P03": [
+     "K30P01",
+     "DragonsGrip"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Obsession Roulette Build",
+   "killer": "268435486",
+   "perks": [
+    "Save_The_Best_For_Last",
+    "K44P01",
+    "Nemesis",
+    "Rancor"
+   ],
+   "alts": {
+    "Save_The_Best_For_Last": [
+     "Surge"
+    ],
+    "K44P01": [],
+    "Nemesis": [],
+    "Rancor": []
+   },
+   "notas": [
+    "Celestial Witness will keep rotating the Obsession away from you every 30s, making it easy to quickly stack up your first perk to become increasingly hard to avoid.",
+    "In the endgame, use your stealth from drones to quickly close the gap with the Obsession and immediately instadown and mori them. They will be revealed by Nemesis when they become a new Obsession!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435486",
+   "perks": [
+    "K25P01",
+    "K31P03",
+    "K25P03",
+    "K25P02"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K31P03": [],
+    "K25P03": [],
+    "K25P02": [
+     "No_One_Escapes_Death",
+     "Unrelenting"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435487",
+   "perks": [
+    "CorruptIntervention",
+    "K44P03",
+    "pop_goes_the_weasel",
+    "K33P02"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K44P03": [
+     "K27P02",
+     "K22P02"
+    ],
+    "pop_goes_the_weasel": [
+     "K30P01",
+     "K35P03",
+     "K26P02"
+    ],
+    "K33P02": [
+     "K22P03",
+     "No_One_Escapes_Death",
+     "K41P01"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Simple Flexible Build",
+   "killer": "268435487",
+   "perks": [
+    "Unrelenting",
+    "Bamboozle",
+    "Surge",
+    "CorruptIntervention"
+   ],
+   "alts": {
+    "Unrelenting": [
+     "K30P03",
+     "No_One_Escapes_Death",
+     "K33P02"
+    ],
+    "Bamboozle": [],
+    "Surge": [
+     "K44P03",
+     "K30P01"
+    ],
+    "CorruptIntervention": [
+     "BBQAndChilli",
+     "Spies_From_The_Shadows"
+    ]
+   },
+   "notas": [
+    "A very straight-forward build ideal for newer Singularity players that want to have all of their bases covered.",
+    "Bamboozle can help deal with strong windows. If you're in Overclocked mode, your vaults will be extremely fast and force Survivors out of the area."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Endgame Build",
+   "killer": "268435487",
+   "perks": [
+    "K32P03",
+    "K29P03",
+    "K23P03",
+    "RememberMe"
+   ],
+   "alts": {
+    "K32P03": [
+     "K22P03",
+     "K34P03",
+     "K34P02",
+     "BBQAndChilli"
+    ],
+    "K29P03": [
+     "No_One_Escapes_Death"
+    ],
+    "K23P03": [
+     "Rancor"
+    ],
+    "RememberMe": []
+   },
+   "notas": [
+    "A terrifying build meant to defend the exit gates at the end of the game. Survivors taking any damage will be put in a very difficult position thanks to Terminus (or NOED). ",
+    "Ideally, the Obsession will be dead or nearly dead and you'll have reached maximum stacks of Remember Me."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435487",
+   "perks": [
+    "K25P01",
+    "Spies_From_The_Shadows",
+    "Sloppy_Butcher",
+    "Unrelenting"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Spies_From_The_Shadows": [
+     "K32P01"
+    ],
+    "Sloppy_Butcher": [],
+    "Unrelenting": [
+     "No_One_Escapes_Death"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "With Unrelenting, you can sometimes swing into a pallet that you think is about to be dropped by a Survivor while you're in Overclocked mode. If the Survivors don't drop it, you'll recover fast enough to catch them. If they do, the pallet will automatically break."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435488",
+   "perks": [
+    "K42P01",
+    "Unrelenting",
+    "ThrillingTremors",
+    "K26P02"
+   ],
+   "alts": {
+    "K42P01": [],
+    "Unrelenting": [
+     "Agitation",
+     "K36P03"
+    ],
+    "ThrillingTremors": [
+     "BBQAndChilli"
+    ],
+    "K26P02": [
+     "Hex_Ruin",
+     "K23P03"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Unrelenting allows you to destroy fire turrets really quickly with a basic attack, making you lose much less distance in chase.",
+    "Unrelenting can be switched to Dark Arrogance for a similar effect and the extra benefit of increased vaulting speed, which can be stacked with the purple Self-Destruct Bolt add-on.",
+    "Your other perks allow you to damage generators without having to waste much time kicking them."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex Build",
+   "killer": "268435488",
+   "perks": [
+    "Hex_Ruin",
+    "HexUndying",
+    "K42P03",
+    "K37P03"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "HexUndying": [
+     "K37P01"
+    ],
+    "K42P03": [],
+    "K37P03": [
+     "Hex_Thrill_Of_The_Hunt"
+    ]
+   },
+   "notas": [
+    "A hex build meant to overwhelm Survivors with side-objectives. Particularly annoying if you're using the purple Harpoon Gun add-on that constantly makes Survivors scream and interrupts totem cleansing."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Control Build",
+   "killer": "268435488",
+   "perks": [
+    "Discordance",
+    "Tinkerer",
+    "K24P03",
+    "pop_goes_the_weasel"
+   ],
+   "alts": {
+    "Discordance": [],
+    "Tinkerer": [
+     "K30P01"
+    ],
+    "K24P03": [],
+    "pop_goes_the_weasel": []
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435488",
+   "perks": [
+    "K25P01",
+    "Spies_From_The_Shadows",
+    "Unrelenting",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Spies_From_The_Shadows": [
+     "K33P01",
+     "K33P03"
+    ],
+    "Unrelenting": [
+     "Sloppy_Butcher"
+    ],
+    "No_One_Escapes_Death": [
+     "K25P02"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Ultimate Weapon is a great choice to find people but requires opening lockers. Try Spies from the Shadows or Alien Instinct if you want something simpler.",
+    "Unrelenting allows you to destroy fire turrets really quickly with a basic attack, making you lose much less distance in chase."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435489",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K42P01",
+    "Spies_From_The_Shadows"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "Discordance",
+     "K24P01"
+    ],
+    "K26P02": [],
+    "K42P01": [
+     "K26P01",
+     "DeadMansSwitch"
+    ],
+    "Spies_From_The_Shadows": [
+     "Whispers",
+     "K32P01",
+     "Agitation"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex Control Build",
+   "killer": "268435489",
+   "perks": [
+    "Hex_Ruin",
+    "HexUndying",
+    "K42P03",
+    "K31P03"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "HexUndying": [],
+    "K42P03": [
+     "ThrillingTremors",
+     "BBQAndChilli"
+    ],
+    "K31P03": [
+     "NurseCalling"
+    ]
+   },
+   "notas": [
+    "Ruin and Hive Mind help control and monitor gens after your first hook, with other supporting hexes to help."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Scourge Aura Build",
+   "killer": "268435489",
+   "perks": [
+    "K24P01",
+    "K26P02",
+    "K27P01",
+    "K23P03"
+   ],
+   "alts": {
+    "K24P01": [],
+    "K26P02": [],
+    "K27P01": [
+     "BBQAndChilli",
+     "Bitter_Murmur",
+     "Gearhead"
+    ],
+    "K23P03": [
+     "No_One_Escapes_Death",
+     "K26P01",
+     "Hex_Ruin",
+     "K38P02"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435489",
+   "perks": [
+    "K25P01",
+    "K34P02",
+    "K25P03",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K34P02": [],
+    "K25P03": [
+     "Sloppy_Butcher"
+    ],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "NOED and Friends til' the End are a great endgame combo! After hooking a Survivor, another one might be revealed before they can find safety."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435490",
+   "perks": [
+    "K24P01",
+    "BBQAndChilli",
+    "K24P03",
+    "pop_goes_the_weasel"
+   ],
+   "alts": {
+    "K24P01": [],
+    "BBQAndChilli": [
+     "Bitter_Murmur",
+     "NurseCalling",
+     "Tinkerer"
+    ],
+    "K24P03": [
+     "K44P03",
+     "K35P02"
+    ],
+    "pop_goes_the_weasel": [
+     "K35P03"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Overwhelming Aura Build",
+   "killer": "268435490",
+   "perks": [
+    "K24P01",
+    "BBQAndChilli",
+    "Gearhead",
+    "pop_goes_the_weasel"
+   ],
+   "alts": {
+    "K24P01": [],
+    "BBQAndChilli": [
+     "K33P03"
+    ],
+    "Gearhead": [
+     "ImAllEars",
+     "Predator"
+    ],
+    "pop_goes_the_weasel": [
+     "K35P03",
+     "K25P01"
+    ]
+   },
+   "notas": [
+    "A build that will regularly reveal Survivors at the start and throughout the match. Each aura reveal will be boosted by Lethal's Pursuer extra duration effect.",
+    "Your final perk is meant to help slow things down but pick whatever you like!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Ambush Build",
+   "killer": "268435490",
+   "perks": [
+    "NurseCalling",
+    "K24P03",
+    "K35P02",
+    "K26P02"
+   ],
+   "alts": {
+    "NurseCalling": [
+     "K30P01"
+    ],
+    "K24P03": [],
+    "K35P02": [],
+    "K26P02": [
+     "BBQAndChilli"
+    ]
+   },
+   "notas": [
+    "Hyper-aggressive build popularized by u/Relhtar. It revolves around constant hit and run and never committing to unproductive chases. You never chase in the open where Survivors can dispel UVX status easily.",
+    "Kicking gens sets them up for future damage (Eruption) and turns you undetectable (Unforeseen), making it more likely to find healing Survivors with Nurse's Calling.",
+    "Works best with double iridescent add-ons!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435490",
+   "perks": [
+    "K35P03",
+    "K35P02",
+    "Bitter_Murmur",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K35P03": [
+     "K25P01"
+    ],
+    "K35P02": [
+     "K25P02"
+    ],
+    "Bitter_Murmur": [
+     "Spies_From_The_Shadows"
+    ],
+    "No_One_Escapes_Death": [
+     "Sloppy_Butcher",
+     "Unrelenting"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435491",
+   "perks": [
+    "BBQAndChilli",
+    "K33P02",
+    "K40P01",
+    "K32P03"
+   ],
+   "alts": {
+    "BBQAndChilli": [
+     "K24P01"
+    ],
+    "K33P02": [
+     "Unrelenting",
+     "Sloppy_Butcher"
+    ],
+    "K40P01": [
+     "pop_goes_the_weasel",
+     "K44P03"
+    ],
+    "K32P03": [
+     "K26P02"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build. However, it's slightly difficult to modify since it relies on certain perks. Check the suggested alternative perks for some other viable choices.",
+    "The first two perks are the foundation; the help with tracking and chase. The final two are focused on gen-related effects.",
+    "Using both of the compromised gen perks (Machine Learning & Help Wanted) is ideal for very aggressive players but switching one out for something else is completely fine as well."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex-Oriented Build",
+   "killer": "268435491",
+   "perks": [
+    "K26P02",
+    "HexBloodFavor",
+    "Hex_Ruin",
+    "HexUndying"
+   ],
+   "alts": {
+    "K26P02": [],
+    "HexBloodFavor": [],
+    "Hex_Ruin": [
+     "K26P01"
+    ],
+    "HexUndying": [
+     "K25P01"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Instadown & Stealth Build",
+   "killer": "268435491",
+   "perks": [
+    "K34P02",
+    "FurtiveChase",
+    "Surge",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K34P02": [],
+    "FurtiveChase": [],
+    "Surge": [],
+    "No_One_Escapes_Death": [
+     "K22P03",
+     "K33P02"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435491",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "Unrelenting",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "K25P03"
+    ],
+    "Unrelenting": [
+     "Deerstalker",
+     "Spies_From_The_Shadows",
+     "Whispers"
+    ],
+    "No_One_Escapes_Death": [
+     "K25P02"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Unrelenting is a very simple perk that helps you recover faster after each attack. You can also try Deerstalker or another information perk if you're struggling to find Survivors.",
+    "Deerstalker will reveal you and a Survivor to each other periodically. It will also make all special items that show your aura backfire on the user and reveal their aura to you when using certain spells!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435492",
+   "perks": [
+    "K24P01",
+    "K26P02",
+    "K42P01",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "K24P01": [
+     "K23P03",
+     "K31P03"
+    ],
+    "K26P02": [
+     "Agitation",
+     "K25P03"
+    ],
+    "K42P01": [],
+    "BBQAndChilli": [
+     "Tinkerer",
+     "ThrillingTremors"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Pain Res & DMS will passively slow down the game for you, with BBQ guiding you after every hook.",
+    "You can manually regress gens in bat form with Turn Back The Clock!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Heavy Slowdown Build",
+   "killer": "268435492",
+   "perks": [
+    "ThrillingTremors",
+    "pop_goes_the_weasel",
+    "K44P03",
+    "FireUp"
+   ],
+   "alts": {
+    "ThrillingTremors": [],
+    "pop_goes_the_weasel": [
+     "K35P03"
+    ],
+    "K44P03": [
+     "K27P02",
+     "K24P03"
+    ],
+    "FireUp": [
+     "K24P01",
+     "K30P01",
+     "K39P02"
+    ]
+   },
+   "notas": [
+    "Thrilling Tremors will let you know what gens to prioritize after each chase. Use bat form to get there as soon as possible if necessary.",
+    "Your other perks are there to help you keep the gens regressed. Pop and Lay Waste will do immense damage together.",
+    "Your final perk is a flexible pick. Pick something that will help you in whatever area you're struggling in the most."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Simple Flow Build",
+   "killer": "268435492",
+   "perks": [
+    "InTheDark",
+    "K26P01",
+    "K25P01",
+    "Spies_From_The_Shadows"
+   ],
+   "alts": {
+    "InTheDark": [
+     "ImAllEars",
+     "Discordance"
+    ],
+    "K26P01": [
+     "ThrillingTremors"
+    ],
+    "K25P01": [],
+    "Spies_From_The_Shadows": [
+     "K33P01",
+     "Discordance"
+    ]
+   },
+   "notas": [
+    "A super simple build that has several perks that work automatically and don't require a lot of input from you!",
+    "Survivors cannot drop a pallet and leave its vicinity without getting hindered by \"Knock Out\".  You can pressure them in Wolf or Vampire form and sometimes get an easy down.",
+    "Your second and third perk provide a bit of information and passive slowdown.",
+    "If you don't mind being a bit active, Ultimate Weapon is a great fourth perk to occasionally find Survivors. Otherwise, Spies from the Shadows or any other alternative 4th perk is a good choice that requires little work from you."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435492",
+   "perks": [
+    "K25P01",
+    "K37P01",
+    "K37P03",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K37P01": [],
+    "K37P03": [
+     "Spies_From_The_Shadows"
+    ],
+    "No_One_Escapes_Death": [
+     "Whispers"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Dominance will protect both your Wretched Fate and NOED hexes for a few extra seconds! Alternatively, you could bring some useful info perk if you're struggling to locate Survivors.",
+    "Whispers can be a great perk start using; it will tell you when you're getting close to someone, even in bat form."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435493",
+   "perks": [
+    "K24P01",
+    "BBQAndChilli",
+    "Surge",
+    "K42P01"
+   ],
+   "alts": {
+    "K24P01": [
+     "CorruptIntervention",
+     "Discordance"
+    ],
+    "BBQAndChilli": [
+     "ThrillingTremors",
+     "NurseCalling"
+    ],
+    "Surge": [],
+    "K42P01": [
+     "Hex_Ruin"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Scourge Build",
+   "killer": "268435493",
+   "perks": [
+    "K26P02",
+    "K38P02",
+    "K27P01",
+    "K24P01"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K38P02": [],
+    "K27P01": [],
+    "K24P01": [
+     "K25P03"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Instadown Build",
+   "killer": "268435493",
+   "perks": [
+    "K26P02",
+    "K23P01",
+    "Agitation",
+    "Surge"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K23P01": [
+     "K41P01"
+    ],
+    "Agitation": [
+     "FireUp"
+    ],
+    "Surge": [
+     "BBQAndChilli",
+     "Spies_From_The_Shadows"
+    ]
+   },
+   "notas": [
+    "Agitation extends your Terror Radius, applying Starstruck to possibly even more Survivors. The extra speed also allows you to reliably reach a Pain Res Scourge Hook.",
+    "Early on, prioritize triggering Pain Res unless you have a golden opportunity to go for instadowns. Later on, with fewer gens on the board, Starstruck will become harder and harder to avoid."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435493",
+   "perks": [
+    "K25P01",
+    "K38P02",
+    "Sloppy_Butcher",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K38P02": [
+     "Spies_From_The_Shadows"
+    ],
+    "Sloppy_Butcher": [],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435494",
+   "perks": [
+    "K26P02",
+    "K38P02",
+    "Monstrous_Shrine",
+    "K25P03"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K38P02": [],
+    "Monstrous_Shrine": [
+     "K27P01",
+     "HangmansTrick",
+     "BBQAndChilli"
+    ],
+    "K25P03": [
+     "K22P03",
+     "Enduring"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "This build is heavily based on Scourge Hook perks; even if you're unlucky with the scourge hook spawn, you will be able to create new ones with Jagged Compass!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex Build",
+   "killer": "268435494",
+   "perks": [
+    "Hex_Ruin",
+    "HexUndying",
+    "K42P03",
+    "K26P03"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "HexUndying": [
+     "Hex_Thrill_Of_The_Hunt"
+    ],
+    "K42P03": [],
+    "K26P03": []
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Simple Aura Build",
+   "killer": "268435494",
+   "perks": [
+    "K24P01",
+    "K33P03",
+    "DeadMansSwitch",
+    "K26P01"
+   ],
+   "alts": {
+    "K24P01": [],
+    "K33P03": [
+     "BBQAndChilli",
+     "K34P02"
+    ],
+    "DeadMansSwitch": [
+     "pop_goes_the_weasel",
+     "K30P01"
+    ],
+    "K26P01": [
+     "K23P03"
+    ]
+   },
+   "notas": [],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435494",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "K39P02",
+    "K25P02"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "K25P03"
+    ],
+    "K39P02": [],
+    "K25P02": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435495",
+   "perks": [
+    "Discordance",
+    "K42P01",
+    "ThrillingTremors",
+    "K25P01"
+   ],
+   "alts": {
+    "Discordance": [
+     "CorruptIntervention"
+    ],
+    "K42P01": [
+     "Hex_Ruin",
+     "DeadMansSwitch"
+    ],
+    "ThrillingTremors": [
+     "BBQAndChilli"
+    ],
+    "K25P01": []
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Compromised Build",
+   "killer": "268435495",
+   "perks": [
+    "K44P03",
+    "K32P03",
+    "K40P01",
+    "K42P03"
+   ],
+   "alts": {
+    "K44P03": [
+     "K22P02",
+     "pop_goes_the_weasel",
+     "K24P03"
+    ],
+    "K32P03": [
+     "K30P01"
+    ],
+    "K40P01": [],
+    "K42P03": [
+     "Tinkerer",
+     "ThrillingTremors"
+    ]
+   },
+   "notas": [
+    "A build that allows you to kick generators and gain powerful buffs if they get completed later. ",
+    "Do not be tempted to kick every gen you come across unless you're already in a dominating position. Your priority is still to end chases as fast as possible.",
+    "Your 4th perk helps to keep an eye on gens. Hive Mind provides a similar effect as the blue \"Bonnie's Guitar\" add-on but without any downside. You can use an alternative perk if you're using that add-on instead."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Breaking Speed Build",
+   "killer": "268435495",
+   "perks": [
+    "K24P01",
+    "K30P01",
+    "K24P03",
+    "FireUp"
+   ],
+   "alts": {
+    "K24P01": [
+     "K34P02"
+    ],
+    "K30P01": [
+     "K44P03"
+    ],
+    "K24P03": [],
+    "FireUp": [
+     "Brutal_Strength"
+    ]
+   },
+   "notas": [
+    "Can be stacked with the Endo CPU for an even faster break animation!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435495",
+   "perks": [
+    "K25P01",
+    "Sloppy_Butcher",
+    "K40P01",
+    "Bitter_Murmur"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Sloppy_Butcher": [
+     "K25P03",
+     "No_One_Escapes_Death"
+    ],
+    "K40P01": [],
+    "Bitter_Murmur": [
+     "Spies_From_The_Shadows"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435496",
+   "perks": [
+    "K26P02",
+    "Hex_Ruin",
+    "HexUndying",
+    "K26P03"
+   ],
+   "alts": {
+    "K26P02": [
+     "K23P03",
+     "K24P01"
+    ],
+    "Hex_Ruin": [],
+    "HexUndying": [],
+    "K26P03": [
+     "K37P03",
+     "BBQAndChilli"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Very focused on slowing down gens. Your mobility will help keep an eye on totems and overwhelm Survivors with side objectives."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Info & Slowdown Build",
+   "killer": "268435496",
+   "perks": [
+    "K24P01",
+    "K26P02",
+    "K42P01",
+    "K38P02"
+   ],
+   "alts": {
+    "K24P01": [],
+    "K26P02": [],
+    "K42P01": [],
+    "K38P02": [
+     "BBQAndChilli"
+    ]
+   },
+   "notas": [
+    "Focused heavily on gen slowdown but with lethal Pursuer to help guide you at the start."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Oppressive Endgame Build",
+   "killer": "268435496",
+   "perks": [
+    "K23P03",
+    "RememberMe",
+    "Rancor",
+    "Bitter_Murmur"
+   ],
+   "alts": {
+    "K23P03": [],
+    "RememberMe": [
+     "K25P01"
+    ],
+    "Rancor": [
+     "No_One_Escapes_Death"
+    ],
+    "Bitter_Murmur": [
+     "FireUp",
+     "K34P03",
+     "Whispers",
+     "K39P03"
+    ]
+   },
+   "notas": [
+    "An overall nasty endgame build; very slow gates in endgame and possible instakill scenarios for the Obsession if they're caught.",
+    "This build works well on its own but it becomes even stronger with the blue add-on \"Spattered Handkerchief\" that will make everyone infected in the endgame."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435496",
+   "perks": [
+    "K25P01",
+    "K25P03",
+    "K25P02",
+    "Spies_From_The_Shadows"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K25P03": [
+     "Sloppy_Butcher"
+    ],
+    "K25P02": [
+     "K41P01"
+    ],
+    "Spies_From_The_Shadows": [
+     "Whispers",
+     "Bitter_Murmur"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435497",
+   "perks": [
+    "K38P02",
+    "K26P02",
+    "DeadMansSwitch",
+    "K27P01"
+   ],
+   "alts": {
+    "K38P02": [
+     "BBQAndChilli"
+    ],
+    "K26P02": [],
+    "DeadMansSwitch": [
+     "K26P01"
+    ],
+    "K27P01": [
+     "HangmansTrick",
+     "Agitation"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Pain Res & DMS will slow down gens for you and Jagged Compass will often show the best gen to interrupt.",
+    "After each unhook, you create new scourge hooks and get a long aura read that can really to land Vine attacks."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen Kick Build",
+   "killer": "268435497",
+   "perks": [
+    "CorruptIntervention",
+    "K44P03",
+    "K32P03",
+    "K30P01"
+   ],
+   "alts": {
+    "CorruptIntervention": [],
+    "K44P03": [],
+    "K32P03": [
+     "K22P02",
+     "FireUp"
+    ],
+    "K30P01": []
+   },
+   "notas": [
+    "Corrupt Intervention will buy you some time at the start so you don't have to start worrying about all of the available gens on the map just yet.",
+    "Your other perks will trigger heavy regression and other useful effects whenever you have a moment to kick gens."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Chest Radar Build",
+   "killer": "268435497",
+   "perks": [
+    "K37P02",
+    "K22P01",
+    "CorruptIntervention",
+    "K25P01"
+   ],
+   "alts": {
+    "K37P02": [],
+    "K22P01": [
+     "K26P02"
+    ],
+    "CorruptIntervention": [
+     "K26P02"
+    ],
+    "K25P01": [
+     "K31P03",
+     "No_One_Escapes_Death"
+    ]
+   },
+   "notas": [
+    "Human Greed creates pockets around the map where Survivor auras are constantly revealed.",
+    "Hoarder creates extra chests and occasionally alerts you of a Survivor interacting with a dropped item.",
+    "Your other perks are there to help you slow things down a bit. Feel free to experiment."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435497",
+   "perks": [
+    "K25P01",
+    "K42P02",
+    "K42P03",
+    "K42P01"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K42P02": [
+     "K25P03",
+     "Sloppy_Butcher"
+    ],
+    "K42P03": [
+     "K25P02"
+    ],
+    "K42P01": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Remember, each time a gen gets blocked by No Holds Barred you will become undetectable thanks to Secret Project. Cleansed totems will also block gens."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435498",
+   "perks": [
+    "K26P02",
+    "K38P02",
+    "pop_goes_the_weasel",
+    "K25P03"
+   ],
+   "alts": {
+    "K26P02": [],
+    "K38P02": [
+     "BBQAndChilli",
+     "Tinkerer",
+     "Agitation"
+    ],
+    "pop_goes_the_weasel": [
+     "K42P01"
+    ],
+    "K25P03": [
+     "K27P01",
+     "K30P01",
+     "Spies_From_The_Shadows",
+     "K31P03"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Scourge Hook: Jagged Compass will keep creating new Scourge Hooks to guarantee value on your perks, and sometimes point you in the direction of the most progressed generator (which wil be highlighted in yellow). You can then proceed to hit it with one of your regression/gen-blocking perks.",
+    "Make sure that you trigger Pain Res on a Survivor's 1st or 2nd hook, since sometimes Jason kills them directly on the third one and you won't get value from it then. You can also use a non-sacrificial hook spear to ensure that you can pick them up normally instead of triggering the mori.",
+    "Scourge Hook: Weeping Wounds/Gift of Pain will trigger 100% of the time, thanks to Jagged Compass. Floods of Rage is also a great alternative if you need more info. This 4th perk slot is very flexible and can be anything you want."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Ruin-Focused Build",
+   "killer": "268435498",
+   "perks": [
+    "Hex_Ruin",
+    "HexUndying",
+    "K26P03",
+    "K42P03"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "HexUndying": [],
+    "K26P03": [],
+    "K42P03": [
+     "K37P03",
+     "BBQAndChilli",
+     "Spies_From_The_Shadows"
+    ]
+   },
+   "notas": [
+    "With Ruin, you'll be able to tell whether a gen is being worked on easily even while you're in Omnipresent Evil mode.",
+    "Your other perks are there to support it and bring more slowdown."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Gen-Control Build",
+   "killer": "268435498",
+   "perks": [
+    "Discordance",
+    "Tinkerer",
+    "pop_goes_the_weasel",
+    "K32P03"
+   ],
+   "alts": {
+    "Discordance": [],
+    "Tinkerer": [],
+    "pop_goes_the_weasel": [
+     "K42P01",
+     "K35P03"
+    ],
+    "K32P03": [
+     "K24P03",
+     "K23P03",
+     "K44P03"
+    ]
+   },
+   "notas": [
+    "Uses the classic combo of Discordance & Tinkerer to make sure you interrupt grouped Survivors. If they split up on gens, Tinkerer will warn you when a generator is close to being finished so you can damage it with Pop Goes the Weasel.",
+    "Your 4th perk is a flexible choice based on your playstyle!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435498",
+   "perks": [
+    "K25P01",
+    "K43P02",
+    "K25P03",
+    "K25P02"
+   ],
+   "alts": {
+    "K25P01": [],
+    "K43P02": [
+     "Tinkerer"
+    ],
+    "K25P03": [
+     "Sloppy_Butcher",
+     "Whispers",
+     "Bitter_Murmur"
+    ],
+    "K25P02": [
+     "No_One_Escapes_Death"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435499",
+   "perks": [
+    "Gearhead",
+    "NurseCalling",
+    "Hex_Ruin",
+    "HexUndying"
+   ],
+   "alts": {
+    "Gearhead": [],
+    "NurseCalling": [
+     "K24P01"
+    ],
+    "Hex_Ruin": [
+     "K25P01"
+    ],
+    "HexUndying": [
+     "CorruptIntervention"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Your slowdown from Hex: Ruin can be replaced by other stalling perks that aren't hex-based if you prefer.",
+    "You can also replace one (or both) of your slowdown perks with more aura reading if you want.",
+    "Don't forget to bring one of the aura add-ons like Blind of the Prophet, especially if you're using Lethal Pursuer."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Hex Trap Build",
+   "killer": "268435499",
+   "perks": [
+    "Hex_Ruin",
+    "K37P01",
+    "K26P03",
+    "HexRetribution"
+   ],
+   "alts": {
+    "Hex_Ruin": [],
+    "K37P01": [
+     "Hex_The_Third_Seal",
+     "K42P03"
+    ],
+    "K26P03": [
+     "HexUndying"
+    ],
+    "HexRetribution": [
+     "K37P03",
+     "K24P01"
+    ]
+   },
+   "notas": [
+    "Your first two hexes punish Survivors and slow down their gen progress, however...",
+    "Every time a hex is cleansed, you can relight it with Pentimento to create team-wide gen slowdown.",
+    "On top of that, with Retribution you will reveal the entire team, often letting you find vulnerable Survivors."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Obsession-Reveal Build",
+   "killer": "268435499",
+   "perks": [
+    "Nemesis",
+    "K44P01",
+    "K24P01",
+    "CorruptIntervention"
+   ],
+   "alts": {
+    "Nemesis": [],
+    "K44P01": [],
+    "K24P01": [
+     "Hex_Ruin",
+     "Rancor"
+    ],
+    "CorruptIntervention": [
+     "K25P01",
+     "RememberMe"
+    ]
+   },
+   "notas": [
+    "Celestial Witness switches or reveals the Obsession every 30s. ",
+    "Anytime the Obsession changes, Nemesis makes them Oblivious and reveals them for a long time, making them quite vulnerable to being sniped by your pillars.",
+    "Your other perks just provide a bit of slowdown or complement this combo."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435499",
+   "perks": [
+    "K25P01",
+    "Deerstalker",
+    "Bitter_Murmur",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "K25P01": [],
+    "Deerstalker": [],
+    "Bitter_Murmur": [
+     "K44P01",
+     "Tinkerer",
+     "NurseCalling"
+    ],
+    "No_One_Escapes_Death": [
+     "Enduring",
+     "NurseCalling"
+    ]
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too.",
+    "Deerstalker will make you see Survivors that see you with their perks and also reveal you and the Survivor with least chase time every 30s.",
+    "Remember that with Deerstalker, each time it activates the Survivor sees your aura as well! They will often react accordingly.",
+    "Bitter Murmur might give you unexpected info to snipe Survivors and also reveals everyone in the endgame, which could make Hex: NOED really valuable. Ideally, switch to A Nurse's Calling when you can!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Generic Build",
+   "killer": "268435500",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K42P01",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "CorruptIntervention": [
+     "K24P01"
+    ],
+    "K26P02": [],
+    "K42P01": [],
+    "BBQAndChilli": [
+     "K35P03",
+     "K38P02",
+     "No_One_Escapes_Death",
+     "K33P02"
+    ]
+   },
+   "notas": [
+    "Reliable and well-rounded build; a good starting point until you find the ideal build for your playstyle.",
+    "Very heavily focused on slowdown perks that don't require you to go out of your way to kick generators. This allows you to focus on the chase and leveling up your toys.",
+    "Your final perk helps to catch up after using a basic attack, but feel free to swap it for something else if you'd prefer."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Scourge Heavy Build",
+   "killer": "268435500",
+   "perks": [
+    "K24P01",
+    "K26P02",
+    "Monstrous_Shrine",
+    "BBQAndChilli"
+   ],
+   "alts": {
+    "K24P01": [],
+    "K26P02": [],
+    "Monstrous_Shrine": [],
+    "BBQAndChilli": [
+     "K38P02",
+     "CorruptIntervention"
+    ]
+   },
+   "notas": [
+    "Lethal Pursuer allows you to consistently level up the Bike Horn if you run the \"Emily\" add-on. It has great synergy with Barbecue and any aura-reading add-on."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Locker Info Build",
+   "killer": "268435500",
+   "perks": [
+    "K33P01",
+    "Monstrous_Shrine",
+    "K26P02",
+    "K31P03"
+   ],
+   "alts": {
+    "K33P01": [],
+    "Monstrous_Shrine": [],
+    "K26P02": [],
+    "K31P03": [
+     "No_One_Escapes_Death",
+     "K25P03"
+    ]
+   },
+   "notas": [
+    "Opening a locker triggers Ultimate Weapon to reveal Survivors near you; this is very useful to find nearby Survivors after you hook someone or during the endgame with NOED (which can be used instead of Leverage if you see many medkits in the lobby).",
+    "Once you flush out any nearby Survivors with Ultimate Weapon, you can then chase them far away from the hook to trigger the passive effects of Monstrous Shrine!"
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Beginner Perks Only",
+   "killer": "268435500",
+   "perks": [
+    "Unrelenting",
+    "K25P01",
+    "Whispers",
+    "No_One_Escapes_Death"
+   ],
+   "alts": {
+    "Unrelenting": [],
+    "K25P01": [],
+    "Whispers": [],
+    "No_One_Escapes_Death": []
+   },
+   "notas": [
+    "Only uses perks available to this Killer or global perks available to everyone. It might include some alternative perk ideas from one of the five free Killers too."
+   ],
+   "accesorios": [],
+   "fuente": "otz"
+  },
+  {
+   "nombre": "Best Killer Gen Control",
+   "killer": null,
+   "perks": [
+    "CorruptIntervention",
+    "pop_goes_the_weasel",
+    "K26P01",
+    "K25P01"
+   ],
+   "estilos": [
+    "meta",
+    "slowdown",
+    "gen",
+    "defense"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "DLC-Free Killer Basics",
+   "killer": null,
+   "perks": [
+    "Agitation",
+    "Iron_Grasp",
+    "Whispers",
+    "Brutal_Strength"
+   ],
+   "estilos": [
+    "beginner",
+    "chase",
+    "hook"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Hex Lockdown",
+   "killer": null,
+   "perks": [
+    "Hex_Ruin",
+    "Hex_Thrill_Of_The_Hunt",
+    "K42P03",
+    "K26P03"
+   ],
+   "estilos": [
+    "hex",
+    "slowdown",
+    "gen",
+    "defense"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Leave the Hook Pressure",
+   "killer": null,
+   "perks": [
+    "Monstrous_Shrine",
+    "MakeYourChoice",
+    "CorruptIntervention",
+    "K24P01"
+   ],
+   "estilos": [
+    "slowdown",
+    "hook",
+    "pressure"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Animatronic Generator Control",
+   "killer": "268435495",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K42P01",
+    "Mindbreaker"
+   ],
+   "estilos": [
+    "slowdown",
+    "gen",
+    "defense",
+    "control"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K40_12",
+    "Addon_K40_03"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Artist Pain Pressure",
+   "killer": "268435481",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "DeadMansSwitch",
+    "K33P02"
+   ],
+   "estilos": [
+    "slowdown",
+    "gen",
+    "defense",
+    "pressure"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K26Power_19",
+    "Addon_K26Power_09"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Gen Kick Elite",
+   "killer": "268435476",
+   "perks": [
+    "K26P02",
+    "pop_goes_the_weasel",
+    "K25P01",
+    "K27P02"
+   ],
+   "estilos": [
+    "gen",
+    "regression",
+    "kick",
+    "snowball"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Rush_CompoundSeven",
+    "Addon_Rush_Foxglove"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Cannibal Chainsaw Pressure",
+   "killer": "268435464",
+   "perks": [
+    "BBQAndChilli",
+    "K26P02",
+    "CorruptIntervention",
+    "pop_goes_the_weasel"
+   ],
+   "estilos": [
+    "slowdown",
+    "info",
+    "pressure"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "ADDON_LFChainsaw_ChainsawFile",
+    "ADDON_LFChainsaw_SparkPlug"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Cenobite Hook Lockdown",
+   "killer": "268435480",
+   "perks": [
+    "K26P02",
+    "DeadMansSwitch",
+    "CorruptIntervention",
+    "K42P01"
+   ],
+   "estilos": [
+    "slowdown",
+    "gen",
+    "defense",
+    "hook"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K25Power_17",
+    "Addon_K25Power_15"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Cenobite Weeping Hex",
+   "killer": "268435480",
+   "perks": [
+    "K25P02",
+    "K25P03",
+    "K26P02",
+    "DeadMansSwitch"
+   ],
+   "estilos": [
+    "hex",
+    "slowdown",
+    "hook"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K25Power_17",
+    "Addon_K25Power_15"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Brutal Chase",
+   "killer": "268435467",
+   "perks": [
+    "Bamboozle",
+    "Brutal_Strength",
+    "K22P03",
+    "K28P01"
+   ],
+   "estilos": [
+    "chase",
+    "anti-loop"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_GasBomb_04",
+    "Addon_GasBomb_02"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Dark Lord Hex Control",
+   "killer": "268435492",
+   "perks": [
+    "K42P03",
+    "Hex_Thrill_Of_The_Hunt",
+    "Hex_Ruin",
+    "K26P03"
+   ],
+   "estilos": [
+    "hex",
+    "slowdown",
+    "control"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K37_18",
+    "Addon_K37_09"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Deathslinger Redeemer Lockdown",
+   "killer": "268435474",
+   "perks": [
+    "DeadMansSwitch",
+    "K26P02",
+    "CorruptIntervention",
+    "Gearhead"
+   ],
+   "estilos": [
+    "slowdown",
+    "info",
+    "chase"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Harpoon_ModifiedAmmoBelt",
+    "Addon_Harpoon_RicketyChain"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Demogorgon Portal Pressure",
+   "killer": "268435472",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K42P01",
+    "DeadMansSwitch"
+   ],
+   "estilos": [
+    "slowdown",
+    "gen",
+    "defense",
+    "pressure"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Demogorgon_BarbsGlasses",
+    "Addon_Demogorgon_LerproseLichen"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Doctor Static Pressure",
+   "killer": "268435462",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "DeadMansSwitch",
+    "K33P02"
+   ],
+   "estilos": [
+    "slowdown",
+    "gen",
+    "defense",
+    "control"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Spark_DisciplineMuYisNotes",
+    "Addon_Spark_HighStimulusElectrode"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Dredge Darkness Ambush",
+   "killer": "268435483",
+   "perks": [
+    "K28P02",
+    "K26P02",
+    "CorruptIntervention",
+    "K25P01"
+   ],
+   "estilos": [
+    "info",
+    "slowdown",
+    "ambush"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K28_02",
+    "Addon_K28_04"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Executioner Hex Lockdown",
+   "killer": "268435475",
+   "perks": [
+    "Hex_Ruin",
+    "Hex_Thrill_Of_The_Hunt",
+    "K26P03",
+    "K42P03"
+   ],
+   "estilos": [
+    "hex",
+    "slowdown",
+    "chase"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "ADDON_TormentMode_ObsidianGoblet",
+    "ADDON_TormentMode_CinderellaMusicBox"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "First Clock Control",
+   "killer": "268435497",
+   "perks": [
+    "K42P01",
+    "K42P03",
+    "CorruptIntervention",
+    "K25P01"
+   ],
+   "estilos": [
+    "slowdown",
+    "control",
+    "hex"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K42_02",
+    "Addon_K42_08"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "First Secret Project Control",
+   "killer": "268435497",
+   "perks": [
+    "K42P02",
+    "K26P01",
+    "K25P01",
+    "ThrillingTremors"
+   ],
+   "estilos": [
+    "gen",
+    "defense",
+    "stealth",
+    "slowdown"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K42_12",
+    "Addon_K42_05"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Ghost Face Stealth Ambush",
+   "killer": "268435471",
+   "perks": [
+    "ImAllEars",
+    "ThrillingTremors",
+    "K26P02",
+    "CorruptIntervention"
+   ],
+   "estilos": [
+    "stealth",
+    "info",
+    "chase"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Ghost_CheapCologne",
+    "Addon_Ghost_HeadlinesCutouts"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Ghoul Kagune Snowball",
+   "killer": "268435494",
+   "perks": [
+    "K24P01",
+    "K26P02",
+    "DeadMansSwitch",
+    "K26P01"
+   ],
+   "estilos": [
+    "aura",
+    "slowdown",
+    "snowball"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K39_19",
+    "Addon_K39_04"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Good Guy Endgame Dash",
+   "killer": "268435489",
+   "perks": [
+    "RememberMe",
+    "K23P03",
+    "ZanshinTactics",
+    "K29P03"
+   ],
+   "estilos": [
+    "endgame",
+    "aura",
+    "chase"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K34_18",
+    "Addon_K34_07"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Hex Core",
+   "killer": "268435460",
+   "perks": [
+    "Hex_Ruin",
+    "HexUndying",
+    "CorruptIntervention",
+    "K26P02"
+   ],
+   "estilos": [
+    "hex",
+    "slowdown",
+    "control"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_PhantomTrap_BogWater",
+    "Addon_PhantomTrap_DeadFlyMud"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Obsession Chase",
+   "killer": "268435458",
+   "perks": [
+    "Save_The_Best_For_Last",
+    "Play_With_Your_Food",
+    "Enduring",
+    "Brutal_Strength"
+   ],
+   "estilos": [
+    "chase",
+    "anti-loop",
+    "obsession"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Chainsaw_009",
+    "ADDON_Chainsaw_CarburatorGuide"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Houndmaster Scent Chase",
+   "killer": "268435493",
+   "perks": [
+    "K38P02",
+    "K26P02",
+    "CorruptIntervention",
+    "K30P01"
+   ],
+   "estilos": [
+    "chase",
+    "slowdown",
+    "info"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K38_03",
+    "Addon_K38_02"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Huntress Hatchet Tempo",
+   "killer": "268435463",
+   "perks": [
+    "K26P02",
+    "CorruptIntervention",
+    "K25P01",
+    "BBQAndChilli"
+   ],
+   "estilos": [
+    "slowdown",
+    "chase",
+    "info"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Hatchet_AmanitaToxin",
+    "Addon_Hatchet_BandagedHaft"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Judgment Cross-Map Aura",
+   "killer": "268435499",
+   "perks": [
+    "K24P01",
+    "NurseCalling",
+    "Nemesis",
+    "K44P01"
+   ],
+   "estilos": [
+    "aura",
+    "tracking",
+    "obsession"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K44_08",
+    "Addon_K44_10"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Judgment Hex Lockdown",
+   "killer": "268435499",
+   "perks": [
+    "K44P02",
+    "HexUndying",
+    "K26P03",
+    "K26P02"
+   ],
+   "estilos": [
+    "hex",
+    "slowdown",
+    "hook"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K44_02",
+    "Addon_K44_17"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Knight Silent Patrol",
+   "killer": "268435485",
+   "perks": [
+    "K43P02",
+    "K30P02",
+    "Tinkerer",
+    "K35P02"
+   ],
+   "estilos": [
+    "stealth",
+    "hex",
+    "info"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K30_05",
+    "Addon_K30_09"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Krasue Ravenous Pressure",
+   "killer": "268435496",
+   "perks": [
+    "K41P01",
+    "CorruptIntervention",
+    "K26P02",
+    "K25P01"
+   ],
+   "estilos": [
+    "hook",
+    "pressure",
+    "snowball"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K41_02",
+    "Addon_K41_04"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Legion Feral Frenzy Snowball",
+   "killer": "268435469",
+   "perks": [
+    "Discordance",
+    "K26P02",
+    "K25P01",
+    "CorruptIntervention"
+   ],
+   "estilos": [
+    "chase",
+    "info",
+    "slowdown"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "ADDON_Frenzy_FriendshipBracelet",
+    "ADDON_Frenzy_MischiefList"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Lich Spell Cycle",
+   "killer": "268435491",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K25P01",
+    "K30P01"
+   ],
+   "estilos": [
+    "slowdown",
+    "info",
+    "control"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K36_04",
+    "Addon_K36_02"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Mastermind Virulent Pressure",
+   "killer": "268435484",
+   "perks": [
+    "K26P02",
+    "pop_goes_the_weasel",
+    "K24P03",
+    "K26P01"
+   ],
+   "estilos": [
+    "slowdown",
+    "gen",
+    "defense",
+    "chase"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K29_20",
+    "Addon_K29_19"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Nemesis T-Virus Chase",
+   "killer": "268435479",
+   "perks": [
+    "K24P01",
+    "K30P01",
+    "K26P02",
+    "CorruptIntervention"
+   ],
+   "estilos": [
+    "chase",
+    "info",
+    "slowdown"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K24Power_2",
+    "Addon_K24Power_1"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Endgame Trap",
+   "killer": "268435465",
+   "perks": [
+    "BloodWarden",
+    "K23P03",
+    "RememberMe",
+    "Bitter_Murmur"
+   ],
+   "estilos": [
+    "endgame",
+    "trap"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_DreamInducer_GardenRake",
+    "Addon_DreamInducer_KidsDrawing"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Aura Hunt",
+   "killer": "268435459",
+   "perks": [
+    "NurseCalling",
+    "BBQAndChilli",
+    "K28P02",
+    "Bitter_Murmur"
+   ],
+   "estilos": [
+    "aura",
+    "tracking"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Blinker_009",
+    "Addon_Blinker_001"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Oni Blood Rush",
+   "killer": "268435473",
+   "perks": [
+    "Nemesis",
+    "Save_The_Best_For_Last",
+    "K26P02",
+    "CorruptIntervention"
+   ],
+   "estilos": [
+    "chase",
+    "snowball",
+    "pressure"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Kanobo_BlackenedToenail",
+    "Addon_Kanobo_CrackedSakazuki"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Flood of Fear",
+   "killer": "268435482",
+   "perks": [
+    "K27P02",
+    "K27P01",
+    "Surge",
+    "Mindbreaker"
+   ],
+   "estilos": [
+    "slowdown",
+    "aura",
+    "pressure"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_TheOnryo_03",
+    "Addon_TheOnryo_04"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Pig Trap Pressure",
+   "killer": "268435466",
+   "perks": [
+    "K26P02",
+    "pop_goes_the_weasel",
+    "K24P03",
+    "Brutal_Strength"
+   ],
+   "estilos": [
+    "slowdown",
+    "chase",
+    "trap"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_ReverseBearTrap_RuleSetN2",
+    "Addon_ReverseBearTrap_VideoTape"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Gen Lockdown",
+   "killer": "268435470",
+   "perks": [
+    "CorruptIntervention",
+    "K25P01",
+    "K27P02",
+    "Discordance"
+   ],
+   "estilos": [
+    "slowdown",
+    "control"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Plague_HealingSalve",
+    "Addon_Plague_LimestoneSeal"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Shape Cull the Weak",
+   "killer": "268435461",
+   "perks": [
+    "Dying_Light",
+    "Save_The_Best_For_Last",
+    "Play_With_Your_Food",
+    "CorruptIntervention"
+   ],
+   "estilos": [
+    "obsession",
+    "slowdown",
+    "chase"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Stalker_BlondHair",
+    "Addon_Stalker_BoyfriendsMemo"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Shape Stalk and Snap",
+   "killer": "268435461",
+   "perks": [
+    "Save_The_Best_For_Last",
+    "Play_With_Your_Food",
+    "CorruptIntervention",
+    "K26P02"
+   ],
+   "estilos": [
+    "chase",
+    "snowball",
+    "obsession"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Stalker_BlondHair",
+    "Addon_Stalker_BoyfriendsMemo"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Singularity Pod Control",
+   "killer": "268435487",
+   "perks": [
+    "K32P03",
+    "K30P01",
+    "K26P02",
+    "CorruptIntervention"
+   ],
+   "estilos": [
+    "slowdown",
+    "info",
+    "control"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K32_01",
+    "Addon_K32_06"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Skull Merchant Radar Lockdown",
+   "killer": "268435486",
+   "perks": [
+    "CorruptIntervention",
+    "K26P02",
+    "K42P01",
+    "DeadMansSwitch"
+   ],
+   "estilos": [
+    "slowdown",
+    "gen",
+    "defense",
+    "tracking"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K31_11",
+    "Addon_K31_17"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Slasher Camp Blood Breaker",
+   "killer": "268435498",
+   "perks": [
+    "K43P03",
+    "K43P01",
+    "SpiritFury",
+    "Brutal_Strength"
+   ],
+   "estilos": [
+    "chase",
+    "anti-loop",
+    "hex",
+    "pressure"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K43_14",
+    "Addon_K43_09"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Spirit Phase Chase",
+   "killer": "268435468",
+   "perks": [
+    "SpiritFury",
+    "Enduring",
+    "K26P02",
+    "CorruptIntervention"
+   ],
+   "estilos": [
+    "chase",
+    "anti-loop",
+    "slowdown"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_PhaseWalker_GiftedBambooComb",
+    "Addon_PhaseWalker_OrigamiCrane"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Terrifier Endgame Finale",
+   "killer": "268435500",
+   "perks": [
+    "K45P02",
+    "K45P01",
+    "K23P03",
+    "BloodWarden"
+   ],
+   "estilos": [
+    "endgame",
+    "pressure",
+    "fun"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K45_18",
+    "Addon_K45_17"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Terrifier Toy Box Chaos",
+   "killer": "268435500",
+   "perks": [
+    "K45P03",
+    "K26P02",
+    "CorruptIntervention",
+    "K25P01"
+   ],
+   "estilos": [
+    "chase",
+    "slowdown",
+    "fun"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K45_15",
+    "Addon_K45_01"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Hook Snowball",
+   "killer": "268435456",
+   "perks": [
+    "Agitation",
+    "DeadMansSwitch",
+    "BloodEcho",
+    "K29P02"
+   ],
+   "estilos": [
+    "hook",
+    "snowball"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Beartrap_TrapperSack",
+    "Addon_Beartrap_007"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Trickster Hex Anti-Loop",
+   "killer": "268435478",
+   "perks": [
+    "K26P03",
+    "Hex_Ruin",
+    "Hex_Thrill_Of_The_Hunt",
+    "K23P02"
+   ],
+   "estilos": [
+    "hex",
+    "chase",
+    "anti-loop"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Trickster_18",
+    "Addon_Trickster_13"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Twins Hex Ruin Snowball",
+   "killer": "268435477",
+   "perks": [
+    "K22P03",
+    "Hex_Ruin",
+    "K37P01",
+    "HexUndying"
+   ],
+   "estilos": [
+    "hex",
+    "chase",
+    "regression"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K22Power_15",
+    "Addon_K22Power_12"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Twins Slug Pressure",
+   "killer": "268435477",
+   "perks": [
+    "Hex_The_Third_Seal",
+    "HexUndying",
+    "K26P03",
+    "Coulrophobia"
+   ],
+   "estilos": [
+    "slug",
+    "hex",
+    "pressure"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K22Power_15",
+    "Addon_K22Power_12"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Endgame Collapse",
+   "killer": "268435490",
+   "perks": [
+    "K26P01",
+    "K25P01",
+    "CorruptIntervention",
+    "No_One_Escapes_Death"
+   ],
+   "estilos": [
+    "endgame",
+    "trap",
+    "slowdown"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K35_03",
+    "Addon_K35_05"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Unknown Undone Pressure",
+   "killer": "268435490",
+   "perks": [
+    "K35P03",
+    "Hex_Ruin",
+    "HexUndying",
+    "K26P02"
+   ],
+   "estilos": [
+    "slowdown",
+    "regression",
+    "hex"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K35_03",
+    "Addon_K35_05"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Lethal Info",
+   "killer": "268435457",
+   "perks": [
+    "K24P01",
+    "BBQAndChilli",
+    "K28P02",
+    "K30P01"
+   ],
+   "estilos": [
+    "aura",
+    "tracking",
+    "info"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_Bell_001",
+    "ADDON_Bell_CoxcombedClapper"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  },
+  {
+   "nombre": "Healing Punish",
+   "killer": "268435488",
+   "perks": [
+    "Coulrophobia",
+    "NurseCalling",
+    "Deathbound",
+    "K33P03"
+   ],
+   "estilos": [
+    "anti-heal",
+    "pressure"
+   ],
+   "parche": "10.3.2a",
+   "accesorios": [
+    "Addon_K33_02",
+    "Addon_K33_05"
+   ],
+   "fuente": "gt",
+   "alts": {}
+  }
+ ]
+}

@@ -1,0 +1,1363 @@
+{
+ "Agitation": {
+  "es": "Agitación",
+  "en": "Agitation",
+  "roles": [
+   "gancho"
+  ],
+  "maleficio": false,
+  "killer": "268435456"
+ },
+ "Bamboozle": {
+  "es": "Desconcierto",
+  "en": "Bamboozle",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435467"
+ },
+ "BBQAndChilli": {
+  "es": "Barbacoa y chile",
+  "en": "Barbecue & Chili",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435464"
+ },
+ "BeastOfPrey": {
+  "es": "Bestia de presa",
+  "en": "Beast of Prey",
+  "roles": [
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435463"
+ },
+ "Bitter_Murmur": {
+  "es": "Murmullo amargo",
+  "en": "Bitter Murmur",
+  "roles": [
+   "info",
+   "final"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "BloodEcho": {
+  "es": "Eco sangriento",
+  "en": "Blood Echo",
+  "roles": [
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": "268435473"
+ },
+ "BloodHound": {
+  "es": "Sabueso de sangre",
+  "en": "Bloodhound",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435457"
+ },
+ "BloodWarden": {
+  "es": "Guardián de sangre",
+  "en": "Blood Warden",
+  "roles": [
+   "final"
+  ],
+  "maleficio": false,
+  "killer": "268435465"
+ },
+ "BoonDestroyer": {
+  "es": "Esperanza destruida",
+  "en": "Shattered Hope",
+  "roles": [
+   "totems"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "Brutal_Strength": {
+  "es": "Fuerza brutal",
+  "en": "Brutal Strength",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435456"
+ },
+ "CorruptIntervention": {
+  "es": "Intervención corrupta",
+  "en": "Corrupt Intervention",
+  "roles": [
+   "bloqueo"
+  ],
+  "maleficio": false,
+  "killer": "268435470"
+ },
+ "Coulrophobia": {
+  "es": "Coulrofobia",
+  "en": "Coulrophobia",
+  "roles": [
+   "ralentizar",
+   "persecucion",
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": "268435467"
+ },
+ "CruelConfinement": {
+  "es": "Restricción cruel",
+  "en": "Cruel Limits",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435472"
+ },
+ "DarkDevotion": {
+  "es": "Devoción oscura",
+  "en": "Dark Devotion",
+  "roles": [
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435470"
+ },
+ "DeadMansSwitch": {
+  "es": "Interruptor del hombre muerto",
+  "en": "Dead Man’s Switch",
+  "roles": [
+   "bloqueo"
+  ],
+  "maleficio": false,
+  "killer": "268435474"
+ },
+ "Deathbound": {
+  "es": "Vínculo mortal",
+  "en": "Deathbound",
+  "roles": [
+   "info",
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": "268435475"
+ },
+ "Deerstalker": {
+  "es": "Acechador de ciervos",
+  "en": "Deerstalker",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "Discordance": {
+  "es": "Discordancia",
+  "en": "Discordance",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435469"
+ },
+ "Distressing": {
+  "es": "Desasosiego",
+  "en": "Distressing",
+  "roles": [
+   "ralentizar"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "DragonsGrip": {
+  "es": "Agarre del dragón",
+  "en": "Dragon’s Grip",
+  "roles": [
+   "bloqueo"
+  ],
+  "maleficio": false,
+  "killer": "268435476"
+ },
+ "Dying_Light": {
+  "es": "Luz que agoniza",
+  "en": "Cull the Weak (antes Dying Light)",
+  "roles": [
+   "ralentizar"
+  ],
+  "maleficio": false,
+  "killer": "268435461"
+ },
+ "Enduring": {
+  "es": "Resistente",
+  "en": "Enduring",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435458"
+ },
+ "FireUp": {
+  "es": "Enfurecimiento",
+  "en": "Fire Up",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435465"
+ },
+ "ForcedPenance": {
+  "es": "Imposición de penitencia",
+  "en": "Forced Penance",
+  "roles": [
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": "268435475"
+ },
+ "FranklinsLoss": {
+  "es": "Muerte de Franklin",
+  "en": "Franklin's Demise",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435464"
+ },
+ "FurtiveChase": {
+  "es": "Persecución furtiva",
+  "en": "Furtive Chase",
+  "roles": [
+   "persecucion",
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435471"
+ },
+ "Gearhead": {
+  "es": "Oído para la maquinaria",
+  "en": "Gearhead",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435474"
+ },
+ "GeneratorOvercharge": {
+  "es": "Sobrecarga",
+  "en": "Overcharge",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435462"
+ },
+ "HangmansTrick": {
+  "es": "Gancho flagelante: Truco del verdugo",
+  "en": "Scourge Hook: Hangman's Trick",
+  "roles": [
+   "gancho"
+  ],
+  "maleficio": false,
+  "killer": "268435466"
+ },
+ "Hex_Devour_Hope": {
+  "es": "Maleficio: Devoradora de esperanza",
+  "en": "Hex: Devour Hope",
+  "roles": [
+   "gancho",
+   "exposicion"
+  ],
+  "maleficio": true,
+  "killer": "268435460"
+ },
+ "Hex_HauntedGround": {
+  "es": "Maleficio: Tierra embrujada",
+  "en": "Hex: Haunted Ground",
+  "roles": [
+   "exposicion",
+   "totems"
+  ],
+  "maleficio": true,
+  "killer": "268435468"
+ },
+ "Hex_HuntressLullaby": {
+  "es": "Maleficio: Nana de cazadora",
+  "en": "Hex: Huntress Lullaby",
+  "roles": [
+   "ralentizar"
+  ],
+  "maleficio": true,
+  "killer": "268435463"
+ },
+ "Hex_Ruin": {
+  "es": "Maleficio: Ruina",
+  "en": "Hex: Ruin",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": true,
+  "killer": "268435460"
+ },
+ "Hex_The_Third_Seal": {
+  "es": "Maleficio: El tercer sello",
+  "en": "Hex: The Third Seal",
+  "roles": [
+   "totems"
+  ],
+  "maleficio": true,
+  "killer": "268435460"
+ },
+ "Hex_Thrill_Of_The_Hunt": {
+  "es": "Maleficio: La emoción de la caza",
+  "en": "Hex: Thrill of the Hunt",
+  "roles": [
+   "ralentizar",
+   "totems"
+  ],
+  "maleficio": true,
+  "killer": ""
+ },
+ "HexBloodFavor": {
+  "es": "Maleficio: Favor de sangre",
+  "en": "Hex: Blood Favor",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": true,
+  "killer": "268435476"
+ },
+ "HexRetribution": {
+  "es": "Maleficio: Represalias",
+  "en": "Hex: Retribution",
+  "roles": [
+   "info",
+   "totems"
+  ],
+  "maleficio": true,
+  "killer": "268435474"
+ },
+ "HexUndying": {
+  "es": "Maleficio: Inmortal",
+  "en": "Hex: Undying",
+  "roles": [
+   "ralentizar",
+   "info",
+   "totems"
+  ],
+  "maleficio": true,
+  "killer": "268435476"
+ },
+ "ImAllEars": {
+  "es": "Soy todo oídos",
+  "en": "I'm All Ears",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435471"
+ },
+ "InfectiousFright": {
+  "es": "Terror contagioso",
+  "en": "Infectious Fright",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435470"
+ },
+ "Insidious": {
+  "es": "Insidia",
+  "en": "Insidious",
+  "roles": [
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "InTheDark": {
+  "es": "Noqueo",
+  "en": "Knock Out",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435464"
+ },
+ "Iron_Grasp": {
+  "es": "Apretón de hierro",
+  "en": "Iron Grasp",
+  "roles": [
+   "gancho"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "Ironmaiden": {
+  "es": "Doncella de hierro",
+  "en": "Iron Maiden",
+  "roles": [
+   "exposicion"
+  ],
+  "maleficio": false,
+  "killer": "268435469"
+ },
+ "K22P01": {
+  "es": "Acaparadora",
+  "en": "Hoarder",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435477"
+ },
+ "K22P02": {
+  "es": "Opresión",
+  "en": "Oppression",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435477"
+ },
+ "K22P03": {
+  "es": "Golpe de gracia",
+  "en": "Coup de Grâce",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435477"
+ },
+ "K23P01": {
+  "es": "Deslumbrado",
+  "en": "Starstruck",
+  "roles": [
+   "gancho",
+   "exposicion"
+  ],
+  "maleficio": false,
+  "killer": "268435478"
+ },
+ "K23P02": {
+  "es": "Maleficio: Control de masas",
+  "en": "Hex: Crowd Control",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": true,
+  "killer": "268435478"
+ },
+ "K23P03": {
+  "es": "Sin escapatoria",
+  "en": "No Way Out",
+  "roles": [
+   "final"
+  ],
+  "maleficio": false,
+  "killer": "268435478"
+ },
+ "K24P01": {
+  "es": "Acecho letal",
+  "en": "Lethal Pursuer",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435479"
+ },
+ "K24P02": {
+  "es": "Histeria",
+  "en": "Hysteria",
+  "roles": [
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435479"
+ },
+ "K24P03": {
+  "es": "Erupción",
+  "en": "Eruption",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435479"
+ },
+ "K25P01": {
+  "es": "Candado",
+  "en": "No Holds Barred (antes Deadlock)",
+  "roles": [
+   "bloqueo"
+  ],
+  "maleficio": false,
+  "killer": "268435480"
+ },
+ "K25P02": {
+  "es": "Maleficio: Juguete",
+  "en": "Hex: Fortune's Fool (antes Hex: Plaything)",
+  "roles": [
+   "ralentizar"
+  ],
+  "maleficio": true,
+  "killer": "268435480"
+ },
+ "K25P03": {
+  "es": "Gancho flagelante: Obsequio doloroso",
+  "en": "Scourge Hook: Weeping Wounds (antes Scourge Hook: Gift of Pain)",
+  "roles": [
+   "ralentizar",
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": "268435480"
+ },
+ "K26P01": {
+  "es": "Acogida nefasta",
+  "en": "Grim Embrace",
+  "roles": [
+   "bloqueo"
+  ],
+  "maleficio": false,
+  "killer": "268435481"
+ },
+ "K26P02": {
+  "es": "Gancho flagelante: Dolor retumbante",
+  "en": "Scourge Hook: Pain Resonance",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435481"
+ },
+ "K26P03": {
+  "es": "Maleficio: Pentimento",
+  "en": "Hex: Pentimento",
+  "roles": [
+   "ralentizar",
+   "totems"
+  ],
+  "maleficio": true,
+  "killer": "268435481"
+ },
+ "K27P01": {
+  "es": "Gancho flagelante: Oleada de ira",
+  "en": "Scourge Hook: Floods of Rage",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435482"
+ },
+ "K27P02": {
+  "es": "Salmuera",
+  "en": "Call of Brine",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435482"
+ },
+ "K27P03": {
+  "es": "Tormenta vil",
+  "en": "Merciless Storm",
+  "roles": [
+   "bloqueo"
+  ],
+  "maleficio": false,
+  "killer": "268435482"
+ },
+ "K28P01": {
+  "es": "Disolución",
+  "en": "Dissolution",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435483"
+ },
+ "K28P02": {
+  "es": "Oscuridad expuesta",
+  "en": "Darkness Revealed",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435483"
+ },
+ "K28P03": {
+  "es": "Toque séptico",
+  "en": "Septic Touch",
+  "roles": [
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": "268435483"
+ },
+ "K29P01": {
+  "es": "Anatomía superior",
+  "en": "Superior Anatomy",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435484"
+ },
+ "K29P02": {
+  "es": "Percepción activada",
+  "en": "Awakened Awareness",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435484"
+ },
+ "K29P03": {
+  "es": "Terminal",
+  "en": "Terminus",
+  "roles": [
+   "final"
+  ],
+  "maleficio": false,
+  "killer": "268435484"
+ },
+ "K30P01": {
+  "es": "Sin escondite",
+  "en": "Nowhere to Hide",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435485"
+ },
+ "K30P02": {
+  "es": "Maleficio: Enfréntate a la oscuridad",
+  "en": "Hex: Face the Darkness",
+  "roles": [
+   "info"
+  ],
+  "maleficio": true,
+  "killer": "268435485"
+ },
+ "K30P03": {
+  "es": "Soberbia",
+  "en": "Hubris",
+  "roles": [
+   "persecucion",
+   "exposicion"
+  ],
+  "maleficio": false,
+  "killer": "268435485"
+ },
+ "K31P01": {
+  "es": "Veda abierta",
+  "en": "Game Afoot",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435486"
+ },
+ "K31P02": {
+  "es": "¡PLAF!",
+  "en": "THWACK!",
+  "roles": [
+   "gancho"
+  ],
+  "maleficio": false,
+  "killer": "268435486"
+ },
+ "K31P03": {
+  "es": "Influencia",
+  "en": "Leverage",
+  "roles": [
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": "268435486"
+ },
+ "K32P01": {
+  "es": "Limitaciones genéticas",
+  "en": "Genetic Limits",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435487"
+ },
+ "K32P02": {
+  "es": "Duda impuesta",
+  "en": "Forced Hesitation",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435487"
+ },
+ "K32P03": {
+  "es": "Aprendizaje de máquina",
+  "en": "Machine Learning",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435487"
+ },
+ "K33P01": {
+  "es": "Arma definitiva",
+  "en": "Ultimate Weapon",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435488"
+ },
+ "K33P02": {
+  "es": "Brutalidad veloz",
+  "en": "Rapid Brutality",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435488"
+ },
+ "K33P03": {
+  "es": "Instinto alienígena",
+  "en": "Alien Instinct",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435488"
+ },
+ "K34P01": {
+  "es": "Maleficio: Dos pueden jugar",
+  "en": "Hex: Two Can Play",
+  "roles": [
+   "totems"
+  ],
+  "maleficio": true,
+  "killer": "268435489"
+ },
+ "K34P02": {
+  "es": "Amigos para siempre",
+  "en": "Friends ‘Til the End",
+  "roles": [
+   "gancho",
+   "exposicion"
+  ],
+  "maleficio": false,
+  "killer": "268435489"
+ },
+ "K34P03": {
+  "es": "Pilas incluidas",
+  "en": "Batteries Included",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435489"
+ },
+ "K35P01": {
+  "es": "Separación",
+  "en": "Unbound",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435490"
+ },
+ "K35P02": {
+  "es": "Imprevisto",
+  "en": "Unforeseen",
+  "roles": [
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435490"
+ },
+ "K35P03": {
+  "es": "Incompleto",
+  "en": "Undone",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435490"
+ },
+ "K36P01": {
+  "es": "Sintonía con la urdimbre",
+  "en": "Weave Attunement",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435491"
+ },
+ "K36P02": {
+  "es": "Toque lánguido",
+  "en": "Languid Touch",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435491"
+ },
+ "K36P03": {
+  "es": "Arrogancia tenebrosa",
+  "en": "Dark Arrogance",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435491"
+ },
+ "K37P01": {
+  "es": "Maleficio: Destino desdichado",
+  "en": "Hex: Wretched Fate",
+  "roles": [
+   "ralentizar"
+  ],
+  "maleficio": true,
+  "killer": "268435492"
+ },
+ "K37P02": {
+  "es": "Codicia humana",
+  "en": "Human Greed",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435492"
+ },
+ "K37P03": {
+  "es": "Dominación",
+  "en": "Dominance",
+  "roles": [
+   "totems"
+  ],
+  "maleficio": false,
+  "killer": "268435492"
+ },
+ "K38P01": {
+  "es": "Trueno ensordecedor",
+  "en": "All-Shaking Thunder",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435493"
+ },
+ "K38P02": {
+  "es": "Gancho flagelante: Brújula serrada",
+  "en": "Scourge Hook: Jagged Compass",
+  "roles": [
+   "info",
+   "gancho"
+  ],
+  "maleficio": false,
+  "killer": "268435493"
+ },
+ "K38P03": {
+  "es": "Sin descanso",
+  "en": "No Quarter",
+  "roles": [
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": "268435493"
+ },
+ "K39P01": {
+  "es": "Maleficio: Solo hay miseria",
+  "en": "Hex: Nothing But Misery",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": true,
+  "killer": "268435494"
+ },
+ "K39P02": {
+  "es": "Unidos eternamente",
+  "en": "Forever Entwined",
+  "roles": [
+   "gancho"
+  ],
+  "maleficio": false,
+  "killer": "268435494"
+ },
+ "K39P03": {
+  "es": "Nadie es libre",
+  "en": "None Are Free",
+  "roles": [
+   "final"
+  ],
+  "maleficio": false,
+  "killer": "268435494"
+ },
+ "K40P01": {
+  "es": "Empleo disponible",
+  "en": "Help Wanted",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435495"
+ },
+ "K40P02": {
+  "es": "Miedo fantasmal",
+  "en": "Phantom Fear",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435495"
+ },
+ "K40P03": {
+  "es": "Avería",
+  "en": "Haywire",
+  "roles": [
+   "final"
+  ],
+  "maleficio": false,
+  "killer": "268435495"
+ },
+ "K41P01": {
+  "es": "Voraz",
+  "en": "Ravenous",
+  "roles": [
+   "gancho",
+   "exposicion"
+  ],
+  "maleficio": false,
+  "killer": "268435496"
+ },
+ "K41P02": {
+  "es": "Mirada errante",
+  "en": "Wandering Eye",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435496"
+ },
+ "K41P03": {
+  "es": "Maleficio: Obertura del mal",
+  "en": "Hex: Overture of Doom",
+  "roles": [
+   "bloqueo"
+  ],
+  "maleficio": true,
+  "killer": "268435496"
+ },
+ "K42P01": {
+  "es": "Retrasa el reloj",
+  "en": "Turn Back The Clock",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435497"
+ },
+ "K42P02": {
+  "es": "Proyecto secreto",
+  "en": "Secret Project",
+  "roles": [
+   "bloqueo",
+   "totems"
+  ],
+  "maleficio": false,
+  "killer": "268435497"
+ },
+ "K42P03": {
+  "es": "Maleficio: Mente colmena",
+  "en": "Hex: Hive Mind",
+  "roles": [
+   "bloqueo",
+   "ralentizar"
+  ],
+  "maleficio": true,
+  "killer": "268435497"
+ },
+ "K43P01": {
+  "es": "Maleficio: Susto de muerte",
+  "en": "Hex: Scared to Death",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": true,
+  "killer": "268435498"
+ },
+ "K43P02": {
+  "es": "Sombra silenciosa",
+  "en": "Silent Shadow",
+  "roles": [
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435498"
+ },
+ "K43P03": {
+  "es": "Desbocamiento",
+  "en": "Rampage",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435498"
+ },
+ "K44P01": {
+  "es": "Testigo celestial",
+  "en": "Celestial Witness",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435499"
+ },
+ "K44P02": {
+  "es": "Maleficio: A tu merced",
+  "en": "Hex: Under Your Thumb",
+  "roles": [
+   "ralentizar"
+  ],
+  "maleficio": true,
+  "killer": "268435499"
+ },
+ "K44P03": {
+  "es": "Aniquilación",
+  "en": "Lay Waste",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435499"
+ },
+ "K45P01": {
+  "es": "Hazmerreír",
+  "en": "Laughingstock",
+  "roles": [
+   "final"
+  ],
+  "maleficio": false,
+  "killer": "268435500"
+ },
+ "K45P02": {
+  "es": "Oleada de asesinatos",
+  "en": "Kill Spree",
+  "roles": [
+   "final"
+  ],
+  "maleficio": false,
+  "killer": "268435500"
+ },
+ "K45P03": {
+  "es": "Triquiñuela",
+  "en": "Funny Business",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435500"
+ },
+ "Lightborn": {
+  "es": "Hijo de la luz",
+  "en": "Lightborn",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435458"
+ },
+ "MadGrit": {
+  "es": "Furia ciega",
+  "en": "Mad Grit",
+  "roles": [
+   "gancho"
+  ],
+  "maleficio": false,
+  "killer": "268435469"
+ },
+ "MakeYourChoice": {
+  "es": "Toma una decisión",
+  "en": "Make your Choice",
+  "roles": [
+   "ralentizar",
+   "gancho",
+   "exposicion"
+  ],
+  "maleficio": false,
+  "killer": "268435466"
+ },
+ "Mindbreaker": {
+  "es": "Quebrantamentes",
+  "en": "Mindbreaker",
+  "roles": [
+   "ralentizar",
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435472"
+ },
+ "MonitorAndAbuse": {
+  "es": "Monitorización y abuso",
+  "en": "Monitor & Abuse",
+  "roles": [
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435462"
+ },
+ "Monstrous_Shrine": {
+  "es": "Gancho flagelante: Santuario monstruoso",
+  "en": "Scourge Hook: Monstrous Shrine",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "Nemesis": {
+  "es": "Némesis",
+  "en": "Nemesis",
+  "roles": [
+   "info",
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435473"
+ },
+ "No_One_Escapes_Death": {
+  "es": "Maleficio: Nadie escapa de la muerte",
+  "en": "Hex: No One Escapes Death",
+  "roles": [
+   "final",
+   "exposicion"
+  ],
+  "maleficio": true,
+  "killer": ""
+ },
+ "NurseCalling": {
+  "es": "Vocación de enfermera",
+  "en": "A Nurse's Calling",
+  "roles": [
+   "info",
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": "268435459"
+ },
+ "OverwhelmingPresence": {
+  "es": "Presencia abrumadora",
+  "en": "Overwhelming Presence",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435462"
+ },
+ "Play_With_Your_Food": {
+  "es": "Jugar con la comida",
+  "en": "See How They Run (antes Play With Your Food)",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435461"
+ },
+ "pop_goes_the_weasel": {
+  "es": "Pim, pam, pum",
+  "en": "Pop Goes the Weasel",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435467"
+ },
+ "Predator": {
+  "es": "Depredación",
+  "en": "Predator",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435457"
+ },
+ "Rancor": {
+  "es": "Rencor",
+  "en": "Rancor",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435468"
+ },
+ "RememberMe": {
+  "es": "Recuérdame",
+  "en": "Remember Me",
+  "roles": [
+   "final"
+  ],
+  "maleficio": false,
+  "killer": "268435465"
+ },
+ "Save_The_Best_For_Last": {
+  "es": "Lo mejor para el final",
+  "en": "Keep Them Waiting (antes Save the best for last)",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435461"
+ },
+ "Shadowborn": {
+  "es": "Hijo de las sombras",
+  "en": "Shadowborn",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435457"
+ },
+ "Sloppy_Butcher": {
+  "es": "Carnicero chapucero",
+  "en": "Sloppy Butcher",
+  "roles": [
+   "anticura"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "Spies_From_The_Shadows": {
+  "es": "Espías de las sombras",
+  "en": "Spies from the Shadows",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "SpiritFury": {
+  "es": "Furia espiritual",
+  "en": "Spirit Fury",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435468"
+ },
+ "Stridor": {
+  "es": "Aliento",
+  "en": "Stridor",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435459"
+ },
+ "Surge": {
+  "es": "Sobretensión",
+  "en": "Surge",
+  "roles": [
+   "regresion"
+  ],
+  "maleficio": false,
+  "killer": "268435472"
+ },
+ "Surveillance": {
+  "es": "Supervisión",
+  "en": "Surveillance",
+  "roles": [
+   "regresion",
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435466"
+ },
+ "TerritorialImperative": {
+  "es": "Instinto territorial",
+  "en": "Territorial Imperative",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": "268435463"
+ },
+ "Thanatophobia": {
+  "es": "Tanatofobia",
+  "en": "Thanatophobia",
+  "roles": [
+   "ralentizar"
+  ],
+  "maleficio": false,
+  "killer": "268435459"
+ },
+ "ThrillingTremors": {
+  "es": "Temblores trepidantes",
+  "en": "Thrilling Tremors",
+  "roles": [
+   "bloqueo"
+  ],
+  "maleficio": false,
+  "killer": "268435471"
+ },
+ "Tinkerer": {
+  "es": "Manitas",
+  "en": "Tinkerer",
+  "roles": [
+   "info",
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435458"
+ },
+ "TrailofTorment": {
+  "es": "Rastro de tormento",
+  "en": "Trail of Torment",
+  "roles": [
+   "sigilo"
+  ],
+  "maleficio": false,
+  "killer": "268435475"
+ },
+ "Unnerving_Presence": {
+  "es": "Presencia perturbadora",
+  "en": "Unnerving Presence",
+  "roles": [
+   "ralentizar"
+  ],
+  "maleficio": false,
+  "killer": "268435456"
+ },
+ "Unrelenting": {
+  "es": "Implacable",
+  "en": "Unrelenting",
+  "roles": [
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "Whispers": {
+  "es": "Murmullos",
+  "en": "Whispers",
+  "roles": [
+   "info"
+  ],
+  "maleficio": false,
+  "killer": ""
+ },
+ "ZanshinTactics": {
+  "es": "Tácticas de zanshin",
+  "en": "Zanshin Tactics",
+  "roles": [
+   "info",
+   "persecucion"
+  ],
+  "maleficio": false,
+  "killer": "268435473"
+ }
+}

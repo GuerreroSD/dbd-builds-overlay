@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+
+# Datos personales de cada usuario
+inventario.json
+ubicaciones.json
+config.json
+
+# Capturas de pantalla (pueden mostrar nombres de otras personas)
+/*.jpg
+/*.jpeg
+/*.png

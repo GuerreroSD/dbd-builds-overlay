@@ -1,0 +1,1352 @@
+{
+ "268435456": {
+  "combos": {
+   "best": [
+    "ADDON_trap_DiamondStone",
+    "Addon_Beartrap_001"
+   ],
+   "solid": [
+    "ADDON_trap_BloodyCoil",
+    "Addon_Beartrap_009"
+   ],
+   "good": [
+    "Addon_Beartrap_007",
+    "Addon_Beartrap_010"
+   ],
+   "fun": [
+    "Addon_Beartrap_001",
+    "ADDON_trap_StitchedBag"
+   ]
+  },
+  "mejores": [
+   "ADDON_trap_BloodyCoil",
+   "ADDON_trap_DiamondStone",
+   "Addon_Beartrap_009",
+   "Addon_Beartrap_001",
+   "Addon_Beartrap_012",
+   "Addon_Beartrap_003",
+   "Addon_Beartrap_007",
+   "Addon_Beartrap_011"
+  ]
+ },
+ "268435457": {
+  "combos": {
+   "best": [
+    "ADDON_Bell_WindstormBlood",
+    "Addon_Bell_006"
+   ],
+   "solid": [
+    "ADDON_Bell_WindstormBlood",
+    "Addon_Bell_008"
+   ],
+   "good": [
+    "Addon_Bell_005",
+    "Addon_Bell_009"
+   ],
+   "fun": [
+    "Addon_Bell_002",
+    "Addon_Bell_001"
+   ]
+  },
+  "mejores": [
+   "ADDON_Bell_WindstormBlood",
+   "Addon_Bell_010",
+   "Addon_Bell_006",
+   "ADDON_Bell_SwiftMud",
+   "ADDON_Bell_AllseeingSpirit",
+   "Addon_Bell_008",
+   "Addon_Bell_005",
+   "Addon_Bell_009"
+  ]
+ },
+ "268435458": {
+  "combos": {
+   "best": [
+    "ADDON_Chainsaw_DoomEngravings",
+    "ADDON_Chainsaw_ThompsonMoonshine"
+   ],
+   "solid": [
+    "ADDON_Chainsaw_ThompsonMoonshine",
+    "Addon_Chainsaw_001"
+   ],
+   "good": [
+    "Addon_Chainsaw_003",
+    "Addon_Chainsaw_012"
+   ],
+   "fun": [
+    "ADDON_Chainsaw_HomemadeMuffler",
+    "Addon_HillbillyChainsaw_IridescentBrick"
+   ]
+  },
+  "mejores": [
+   "ADDON_Chainsaw_DoomEngravings",
+   "ADDON_Chainsaw_ThompsonMoonshine",
+   "Addon_Chainsaw_001",
+   "Addon_Chainsaw_009",
+   "Addon_Chainsaw_006",
+   "Addon_Chainsaw_003",
+   "ADDON_Chainsaw_CarburatorGuide",
+   "Addon_Chainsaw_012"
+  ]
+ },
+ "268435459": {
+  "combos": {
+   "best": [
+    "Addon_Blinker_007",
+    "ADDON_Lastbreath_BadManLastBreath"
+   ],
+   "solid": [
+    "Addon_Blinker_005",
+    "ADDON_Lastbreath_HeavyPanting"
+   ],
+   "good": [
+    "Addon_Blinker_012",
+    "Addon_Blinker_010"
+   ],
+   "fun": [
+    "ADDON_Lastbreath_BadManLastBreath",
+    "ADDON_Lastbreath_SpasmodicBreath"
+   ]
+  },
+  "mejores": [
+   "Addon_Blinker_005",
+   "Addon_Blinker_007",
+   "ADDON_Lastbreath_BadManLastBreath",
+   "ADDON_Lastbreath_HeavyPanting",
+   "ADDON_Lastbreath_JennerLastBreath",
+   "Addon_Blinker_008",
+   "Addon_Blinker_012",
+   "ADDON_Lastbreath_AtaxicRespiration"
+  ]
+ },
+ "268435461": {
+  "combos": {
+   "best": [
+    "Addon_Stalker_JudithsTombstone",
+    "Addon_Stalker_HairBrush"
+   ],
+   "solid": [
+    "Addon_Stalker_MirrorShard",
+    "Addon_Stalker_TombstonePiece"
+   ],
+   "good": [
+    "Addon_Stalker_HairBrush",
+    "Addon_Stalker_TackyEarrings"
+   ],
+   "fun": [
+    "Addon_Stalker_TombstonePiece",
+    "Addon_Stalker_LockOfHair"
+   ]
+  },
+  "mejores": [
+   "Addon_Stalker_JudithsTombstone",
+   "Addon_Stalker_HairBrush",
+   "Addon_Stalker_MirrorShard",
+   "Addon_Stalker_TombstonePiece",
+   "Addon_Stalker_VanityMirror",
+   "Addon_Stalker_LockOfHair",
+   "Addon_Stalker_HairBow",
+   "Addon_Stalker_JewelryBox"
+  ]
+ },
+ "268435460": {
+  "combos": {
+   "best": [
+    "Addon_PhantomTrap_RustyShackles",
+    "Addon_PhantomTrap_WillowWreath"
+   ],
+   "solid": [
+    "Addon_PhantomTrap_WillowWreath",
+    "Addon_PhantomTrap_SwampOrchidNecklet"
+   ],
+   "good": [
+    "Addon_PhantomTrap_CypressNecklet",
+    "Addon_PhantomTrap_DragonflyWings"
+   ],
+   "fun": [
+    "Addon_PhantomTrap_ScarredHand",
+    "Addon_PhantomTrap_WaterloggedShoe"
+   ]
+  },
+  "mejores": [
+   "Addon_PhantomTrap_RustyShackles",
+   "Addon_PhantomTrap_MintRag",
+   "Addon_PhantomTrap_WillowWreath",
+   "Addon_PhantomTrap_SwampOrchidNecklet",
+   "Addon_PhantomTrap_CypressNecklet",
+   "Addon_PhantomTrap_DriedCicada",
+   "Addon_PhantomTrap_DragonflyWings",
+   "Addon_PhantomTrap_DeadFlyMud"
+  ]
+ },
+ "268435462": {
+  "combos": {
+   "best": [
+    "Addon_Spark_JadeCharm",
+    "Addon_Spark_DisciplineMuYisNotes"
+   ],
+   "solid": [
+    "Addon_Spark_DisciplineMuYisNotes",
+    "Addon_Spark_RestraintClassIII"
+   ],
+   "good": [
+    "Addon_Spark_PolishedElectrode",
+    "Addon_Spark_DisciplineClassII"
+   ],
+   "fun": [
+    "Addon_Spark_CalmMuYisNotes",
+    "Addon_Spark_CalmClassII"
+   ]
+  },
+  "mejores": [
+   "Addon_Spark_JadeCharm",
+   "Addon_Spark_DisciplineMuYisNotes",
+   "Addon_Spark_DisciplineClassIII",
+   "Addon_Spark_IridescentGeneral",
+   "Addon_Spark_HighStimulusElectrode",
+   "Addon_Spark_DisciplineClassII",
+   "Addon_Spark_RestraintMuYisNotes",
+   "Addon_Spark_RestraintClassIII"
+  ]
+ },
+ "268435463": {
+  "combos": {
+   "best": [
+    "Addon_Hatchet_OakHaft",
+    "Addon_Hatchet_FlowerBabushka"
+   ],
+   "solid": [
+    "Addon_Hatchet_BegrimedHead",
+    "Addon_Hatchet_GlowingConcoction"
+   ],
+   "good": [
+    "Addon_Hatchet_OakHaft",
+    "Addon_Hatchet_BandagedHaft"
+   ],
+   "fun": [
+    "Addon_Hatchet_IridescentHead",
+    "Addon_Hatchet_YewSeedBrew"
+   ]
+  },
+  "mejores": [
+   "Addon_Hatchet_OakHaft",
+   "Addon_Hatchet_FlowerBabushka",
+   "Addon_Hatchet_GlowingConcoction",
+   "Addon_Hatchet_BandagedHaft",
+   "Addon_Hatchet_ShinyPin",
+   "Addon_Hatchet_MannaGrassBraid",
+   "Addon_Hatchet_IridescentHead",
+   "Addon_Hatchet_YewSeedConcoction"
+  ]
+ },
+ "268435464": {
+  "combos": {
+   "best": [
+    "ADDON_LFChainsaw_BeastsMarks",
+    "ADDON_LFChainsaw_IridescentFlesh"
+   ],
+   "solid": [
+    "ADDON_LFChainsaw_BeastsMarks",
+    "ADDON_LFChainsaw_LightChassis"
+   ],
+   "good": [
+    "ADDON_LFChainsaw_PrimerBulb",
+    "ADDON_LFChainsaw_VegetableOil"
+   ],
+   "fun": [
+    "ADDON_LFChainsaw_SpeedLimiter",
+    "ADDON_LFChainsaw_IridescentFlesh"
+   ]
+  },
+  "mejores": [
+   "ADDON_LFChainsaw_BeastsMarks",
+   "ADDON_LFChainsaw_IridescentFlesh",
+   "ADDON_LFChainsaw_PrimerBulb",
+   "ADDON_LFChainsaw_KnifeScratches",
+   "ADDON_LFChainsaw_DepthGaugeRake",
+   "ADDON_LFChainsaw_LightChassis",
+   "ADDON_LFChainsaw_SparkPlug",
+   "ADDON_LFChainsaw_AwardWinningChili"
+  ]
+ },
+ "268435465": {
+  "combos": {
+   "best": [
+    "Addon_DreamInducer_JumpRope",
+    "Addon_DreamInducer_ZBlock"
+   ],
+   "solid": [
+    "Addon_DreamInducer_PillBottle",
+    "Addon_DreamInducer_NancysSketch"
+   ],
+   "good": [
+    "Addon_DreamInducer_GardenRake",
+    "Addon_DreamInducer_PrototypeClaws"
+   ],
+   "fun": [
+    "Addon_DreamInducer_ClassPhoto",
+    "Addon_DreamInducer_BlackBox"
+   ]
+  },
+  "mejores": [
+   "Addon_DreamInducer_JumpRope",
+   "Addon_DreamInducer_PillBottle",
+   "Addon_DreamInducer_ZBlock",
+   "Addon_DreamInducer_NancysSketch",
+   "Addon_DreamInducer_UnicornBlock",
+   "Addon_DreamInducer_ClassPhoto",
+   "Addon_DreamInducer_GardenRake",
+   "Addon_DreamInducer_NancysMasterpiece"
+  ]
+ },
+ "268435466": {
+  "combos": {
+   "best": [
+    "Addon_ReverseBearTrap_CrateofGears",
+    "Addon_ReverseBearTrap_TamperedTimer"
+   ],
+   "solid": [
+    "Addon_ReverseBearTrap_JigsawsSketch",
+    "Addon_ReverseBearTrap_VideoTape"
+   ],
+   "good": [
+    "Addon_ReverseBearTrap_WorkshopGrease",
+    "Addon_ReverseBearTrap_LastWill"
+   ],
+   "fun": [
+    "Addon_ReverseBearTrap_AmandasLetter",
+    "Addon_ReverseBearTrap_JohnMedicalFile"
+   ]
+  },
+  "mejores": [
+   "Addon_ReverseBearTrap_JigsawsSketch",
+   "Addon_ReverseBearTrap_CrateofGears",
+   "Addon_ReverseBearTrap_TamperedTimer",
+   "Addon_ReverseBearTrap_AmandasSecret",
+   "Addon_ReverseBearTrap_VideoTape",
+   "Addon_ReverseBearTrap_JigsawsAnnotatedPlan",
+   "Addon_ReverseBearTrap_BagofGears",
+   "Addon_ReverseBearTrap_WorkshopGrease"
+  ]
+ },
+ "268435467": {
+  "combos": {
+   "best": [
+    "Addon_GasBomb_16",
+    "Addon_GasBomb_15"
+   ],
+   "solid": [
+    "Addon_GasBomb_19",
+    "Addon_GasBomb_17"
+   ],
+   "good": [
+    "Addon_GasBomb_06",
+    "Addon_GasBomb_08"
+   ],
+   "fun": [
+    "Addon_GasBomb_05",
+    "Addon_GasBomb_03"
+   ]
+  },
+  "mejores": [
+   "Addon_GasBomb_16",
+   "Addon_GasBomb_15",
+   "Addon_GasBomb_17",
+   "Addon_GasBomb_08",
+   "Addon_GasBomb_05",
+   "Addon_GasBomb_19",
+   "Addon_GasBomb_06",
+   "Addon_GasBomb_18"
+  ]
+ },
+ "268435468": {
+  "combos": {
+   "best": [
+    "Addon_PhaseWalker_RustyFlute",
+    "Addon_PhaseWalker_MuddySportsDayCap"
+   ],
+   "solid": [
+    "Addon_PhaseWalker_MotherDaughterRing",
+    "Addon_PhaseWalker_DriedCherryBlossom"
+   ],
+   "good": [
+    "Addon_PhaseWalker_WhiteHairRibbon",
+    "Addon_PhaseWalker_RinsBrokenWatch"
+   ],
+   "fun": [
+    "Addon_PhaseWalker_MotherDaughterRing",
+    "Addon_PhaseWalker_FathersGlasses"
+   ]
+  },
+  "mejores": [
+   "Addon_PhaseWalker_RustyFlute",
+   "Addon_PhaseWalker_MuddySportsDayCap",
+   "Addon_PhaseWalker_WhiteHairRibbon",
+   "Addon_PhaseWalker_MotherDaughterRing",
+   "Addon_PhaseWalker_DriedCherryBlossom",
+   "Addon_PhaseWalker_RinsBrokenWatch",
+   "Addon_PhaseWalker_GiftedBambooComb",
+   "Addon_PhaseWalker_DirtyUwabaki"
+  ]
+ },
+ "268435469": {
+  "combos": {
+   "best": [
+    "ADDON_Frenzy_IridescentButton",
+    "ADDON_Frenzy_FilthyBlade"
+   ],
+   "solid": [
+    "ADDON_Frenzy_FumingMixTape",
+    "ADDON_Frenzy_FilthyBlade"
+   ],
+   "good": [
+    "ADDON_Frenzy_FriendshipBracelet",
+    "ADDON_Frenzy_MischiefList"
+   ],
+   "fun": [
+    "ADDON_Frenzy_EtchedRuler",
+    "ADDON_Frenzy_NastyBlade"
+   ]
+  },
+  "mejores": [
+   "ADDON_Frenzy_IridescentButton",
+   "ADDON_Frenzy_FumingMixTape",
+   "ADDON_Frenzy_FilthyBlade",
+   "ADDON_Frenzy_FriendshipBracelet",
+   "ADDON_Frenzy_MischiefList",
+   "ADDON_Frenzy_EtchedRuler",
+   "ADDON_Frenzy_StabWoundsStudy",
+   "ADDON_Frenzy_NastyBlade"
+  ]
+ },
+ "268435470": {
+  "combos": {
+   "best": [
+    "Addon_Plague_IridescentSeal",
+    "Addon_Plague_DevoteesAmulet"
+   ],
+   "solid": [
+    "Addon_Plague_AshenApple",
+    "Addon_Plague_PrayerApple"
+   ],
+   "good": [
+    "Addon_Plague_PrayerApple",
+    "Addon_Plague_PotentTincture"
+   ],
+   "fun": [
+    "Addon_Plague_PrayerTabletFragment",
+    "Addon_Plague_SeveredToe"
+   ]
+  },
+  "mejores": [
+   "Addon_Plague_IridescentSeal",
+   "Addon_Plague_BlackIncense",
+   "Addon_Plague_AshenApple",
+   "Addon_Plague_PrayerApple",
+   "Addon_Plague_DevoteesAmulet",
+   "Addon_Plague_SeveredToe",
+   "Addon_Plague_PrayerTabletFragment",
+   "Addon_Plague_RubbingOil"
+  ]
+ },
+ "268435471": {
+  "combos": {
+   "best": [
+    "Addon_Ghost_OutdoorSecurityCamera",
+    "Addon_Ghost_DropLegKnifeSheath"
+   ],
+   "solid": [
+    "Addon_Ghost_TheGhostFaceCaughtOnTape",
+    "Addon_Ghost_Philly"
+   ],
+   "good": [
+    "Addon_Ghost_Philly",
+    "Addon_Ghost_WalleyesMatchbook"
+   ],
+   "fun": [
+    "Addon_Ghost_KnifeBeltClip",
+    "Addon_Ghost_LeatherKnifeSheath"
+   ]
+  },
+  "mejores": [
+   "Addon_Ghost_OutdoorSecurityCamera",
+   "Addon_Ghost_DropLegKnifeSheath",
+   "Addon_Ghost_TheGhostFaceCaughtOnTape",
+   "Addon_Ghost_OlsensWallet",
+   "Addon_Ghost_Philly",
+   "Addon_Ghost_DriversLicense",
+   "Addon_Ghost_WalleyesMatchbook",
+   "Addon_Ghost_OlsensAddressBook"
+  ]
+ },
+ "268435472": {
+  "combos": {
+   "best": [
+    "Addon_Demogorgon_BarbsGlasses",
+    "Addon_Demogorgon_BlackHeart"
+   ],
+   "solid": [
+    "Addon_Demogorgon_LerproseLichen",
+    "Addon_Demogorgon_RedMoss"
+   ],
+   "good": [
+    "Addon_Demogorgon_MewsGuts",
+    "Addon_Demogorgon_BlackHeart"
+   ],
+   "fun": [
+    "Addon_Demogorgon_LifeguardWhistle",
+    "Addon_Demogorgon_StickyLining"
+   ]
+  },
+  "mejores": [
+   "Addon_Demogorgon_BarbsGlasses",
+   "Addon_Demogorgon_BlackHeart",
+   "Addon_Demogorgon_LerproseLichen",
+   "Addon_Demogorgon_RedMoss",
+   "Addon_Demogorgon_MewsGuts",
+   "Addon_Demogorgon_LifeguardWhistle",
+   "Addon_Demogorgon_VermillionWebcap",
+   "Addon_Demogorgon_RatLiver"
+  ]
+ },
+ "268435473": {
+  "combos": {
+   "best": [
+    "Addon_Kanobo_LionFang",
+    "Addon_Kanobo_SplinteredHull"
+   ],
+   "solid": [
+    "Addon_Kanobo_LionFang",
+    "Addon_Kanobo_AkitosCrutch"
+   ],
+   "good": [
+    "Addon_Kanobo_ChippedSaihai",
+    "Addon_Kanobo_InkLion"
+   ],
+   "fun": [
+    "Addon_Kanobo_RenjirosBloodyGlove",
+    "Addon_Kanobo_SplinteredHull"
+   ]
+  },
+  "mejores": [
+   "Addon_Kanobo_LionFang",
+   "Addon_Kanobo_SplinteredHull",
+   "Addon_Kanobo_WoodenOniMask",
+   "Addon_Kanobo_AkitosCrutch",
+   "Addon_Kanobo_YamaokaSashimono",
+   "Addon_Kanobo_ChippedSaihai",
+   "Addon_Kanobo_KanaianzenTalisman",
+   "Addon_Kanobo_ScalpedTopknot"
+  ]
+ },
+ "268435474": {
+  "combos": {
+   "best": [
+    "Addon_Harpoon_IridescentCoin",
+    "Addon_Harpoon_WardensKeys"
+   ],
+   "solid": [
+    "Addon_Harpoon_WardensKeys",
+    "Addon_Harpoon_BayshoresCigar"
+   ],
+   "good": [
+    "Addon_Harpoon_ModifiedAmmoBelt",
+    "Addon_Harpoon_RustedSpike"
+   ],
+   "fun": [
+    "Addon_Harpoon_IridescentCoin",
+    "Addon_Harpoon_ClearCreekWhiskey"
+   ]
+  },
+  "mejores": [
+   "Addon_Harpoon_IridescentCoin",
+   "Addon_Harpoon_WardensKeys",
+   "Addon_Harpoon_BayshoresCigar",
+   "Addon_Harpoon_ModifiedAmmoBelt",
+   "Addon_Harpoon_TinOilCan",
+   "Addon_Harpoon_RustedSpike",
+   "Addon_Harpoon_ChewingTobacco",
+   "Addon_Harpoon_HoneyLocustThorns"
+  ]
+ },
+ "268435475": {
+  "combos": {
+   "best": [
+    "ADDON_TormentMode_IridescentSealofMetatron",
+    "ADDON_TormentMode_BlackStrap"
+   ],
+   "solid": [
+    "ADDON_TormentMode_ObsidianGoblet",
+    "ADDON_TormentMode_CrimsonCeremoneyBook"
+   ],
+   "good": [
+    "ADDON_TormentMode_BlackStrap",
+    "ADDON_TormentMode_CinderellaMusicBox"
+   ],
+   "fun": [
+    "ADDON_TormentMode_TabletoftheOppressor",
+    "ADDON_TormentMode_CopperRing"
+   ]
+  },
+  "mejores": [
+   "ADDON_TormentMode_IridescentSealofMetatron",
+   "ADDON_TormentMode_BlackStrap",
+   "ADDON_TormentMode_CinderellaMusicBox",
+   "ADDON_TormentMode_MistyDayRemainsofJudgment",
+   "ADDON_TormentMode_ObsidianGoblet",
+   "ADDON_TormentMode_ScarletEgg",
+   "ADDON_TormentMode_CrimsonCeremoneyBook",
+   "ADDON_TormentMode_TabletoftheOppressor"
+  ]
+ },
+ "268435476": {
+  "combos": {
+   "best": [
+    "Addon_Rush_ShreddedNotes",
+    "Addon_Rush_IridescentBlightTag"
+   ],
+   "solid": [
+    "Addon_Rush_BlightedCrow",
+    "Addon_Rush_BlightedRat"
+   ],
+   "good": [
+    "Addon_Rush_ShreddedNotes",
+    "Addon_Rush_BlightedRat"
+   ],
+   "fun": [
+    "Addon_Rush_AlchemistsRing",
+    "Addon_Rush_VigosJournal"
+   ]
+  },
+  "mejores": [
+   "Addon_Rush_ShreddedNotes",
+   "Addon_Rush_IridescentBlightTag",
+   "Addon_Rush_CompoundThirtyThree",
+   "Addon_Rush_BlightedCrow",
+   "Addon_Rush_BlightedRat",
+   "Addon_Rush_CompoundTwentyOne",
+   "Addon_Rush_AlchemistsRing",
+   "Addon_Rush_VigosJournal"
+  ]
+ },
+ "268435477": {
+  "combos": {
+   "best": [
+    "Addon_K22Power_15",
+    "Addon_K22Power_12"
+   ],
+   "solid": [
+    "Addon_K22Power_19",
+    "Addon_K22Power_4"
+   ],
+   "good": [
+    "Addon_K22Power_4",
+    "Addon_K22Power_2"
+   ],
+   "fun": [
+    "Addon_K22Power_5",
+    "Addon_K22Power_20"
+   ]
+  },
+  "mejores": [
+   "Addon_K22Power_15",
+   "Addon_K22Power_19",
+   "Addon_K22Power_12",
+   "Addon_K22Power_4",
+   "Addon_K22Power_16",
+   "Addon_K22Power_20",
+   "Addon_K22Power_2",
+   "Addon_K22Power_13"
+  ]
+ },
+ "268435478": {
+  "combos": {
+   "best": [
+    "Addon_Trickster_20",
+    "Addon_Trickster_18"
+   ],
+   "solid": [
+    "Addon_Trickster_20",
+    "Addon_Trickster_19"
+   ],
+   "good": [
+    "Addon_Trickster_03",
+    "Addon_Trickster_02"
+   ],
+   "fun": [
+    "Addon_Trickster_17",
+    "Addon_Trickster_15"
+   ]
+  },
+  "mejores": [
+   "Addon_Trickster_20",
+   "Addon_Trickster_19",
+   "Addon_Trickster_17",
+   "Addon_Trickster_18",
+   "Addon_Trickster_13",
+   "Addon_Trickster_09",
+   "Addon_Trickster_03",
+   "Addon_Trickster_15"
+  ]
+ },
+ "268435479": {
+  "combos": {
+   "best": [
+    "Addon_K24Power_14",
+    "Addon_K24Power_5"
+   ],
+   "solid": [
+    "Addon_K24Power_14",
+    "Addon_K24Power_17"
+   ],
+   "good": [
+    "Addon_K24Power_5",
+    "Addon_K24Power_9"
+   ],
+   "fun": [
+    "Addon_K24Power_11",
+    "Addon_K24Power_12"
+   ]
+  },
+  "mejores": [
+   "Addon_K24Power_14",
+   "Addon_K24Power_5",
+   "Addon_K24Power_17",
+   "Addon_K24Power_11",
+   "Addon_K24Power_18",
+   "Addon_K24Power_12",
+   "Addon_K24Power_16",
+   "Addon_K24Power_20"
+  ]
+ },
+ "268435480": {
+  "combos": {
+   "best": [
+    "Addon_K25Power_13",
+    "Addon_K25Power_17"
+   ],
+   "solid": [
+    "Addon_K25Power_17",
+    "Addon_K25Power_16"
+   ],
+   "good": [
+    "Addon_K25Power_09",
+    "Addon_K25Power_07"
+   ],
+   "fun": [
+    "Addon_K25Power_18",
+    "Addon_K25Power_20"
+   ]
+  },
+  "mejores": [
+   "Addon_K25Power_13",
+   "Addon_K25Power_17",
+   "Addon_K25Power_20",
+   "Addon_K25Power_16",
+   "Addon_K25Power_15",
+   "Addon_K25Power_09",
+   "Addon_K25Power_19",
+   "Addon_K25Power_12"
+  ]
+ },
+ "268435481": {
+  "combos": {
+   "best": [
+    "Addon_K26Power_19",
+    "Addon_K26Power_06"
+   ],
+   "solid": [
+    "Addon_K26Power_15",
+    "Addon_K26Power_06"
+   ],
+   "good": [
+    "Addon_K26Power_06",
+    "Addon_K26Power_03"
+   ],
+   "fun": [
+    "Addon_K26Power_20",
+    "Addon_K26Power_03"
+   ]
+  },
+  "mejores": [
+   "Addon_K26Power_19",
+   "Addon_K26Power_15",
+   "Addon_K26Power_06",
+   "Addon_K26Power_17",
+   "Addon_K26Power_03",
+   "Addon_K26Power_16",
+   "Addon_K26Power_07",
+   "Addon_K26Power_13"
+  ]
+ },
+ "268435482": {
+  "combos": {
+   "best": [
+    "Addon_TheOnryo_13",
+    "Addon_TheOnryo_19"
+   ],
+   "solid": [
+    "Addon_TheOnryo_13",
+    "Addon_TheOnryo_14"
+   ],
+   "good": [
+    "Addon_TheOnryo_05",
+    "Addon_TheOnryo_08"
+   ],
+   "fun": [
+    "Addon_TheOnryo_11",
+    "Addon_TheOnryo_15"
+   ]
+  },
+  "mejores": [
+   "Addon_TheOnryo_13",
+   "Addon_TheOnryo_19",
+   "Addon_TheOnryo_14",
+   "Addon_TheOnryo_05",
+   "Addon_TheOnryo_11",
+   "Addon_TheOnryo_12",
+   "Addon_TheOnryo_01",
+   "Addon_TheOnryo_02"
+  ]
+ },
+ "268435483": {
+  "combos": {
+   "best": [
+    "Addon_K28_17",
+    "Addon_K28_12"
+   ],
+   "solid": [
+    "Addon_K28_11",
+    "Addon_K28_07"
+   ],
+   "good": [
+    "Addon_K28_07",
+    "Addon_K28_09"
+   ],
+   "fun": [
+    "Addon_K28_17",
+    "Addon_K28_20"
+   ]
+  },
+  "mejores": [
+   "Addon_K28_11",
+   "Addon_K28_17",
+   "Addon_K28_12",
+   "Addon_K28_07",
+   "Addon_K28_18",
+   "Addon_K28_09",
+   "Addon_K28_20",
+   "Addon_K28_16"
+  ]
+ },
+ "268435484": {
+  "combos": {
+   "best": [
+    "Addon_K29_03",
+    "Addon_K29_19"
+   ],
+   "solid": [
+    "Addon_K29_20",
+    "Addon_K29_09"
+   ],
+   "good": [
+    "Addon_K29_05",
+    "Addon_K29_06"
+   ],
+   "fun": [
+    "Addon_K29_01",
+    "Addon_K29_07"
+   ]
+  },
+  "mejores": [
+   "Addon_K29_03",
+   "Addon_K29_19",
+   "Addon_K29_20",
+   "Addon_K29_05",
+   "Addon_K29_01",
+   "Addon_K29_06",
+   "Addon_K29_09",
+   "Addon_K29_14"
+  ]
+ },
+ "268435485": {
+  "combos": {
+   "best": [
+    "Addon_K30_09",
+    "Addon_K30_14"
+   ],
+   "solid": [
+    "Addon_K30_05",
+    "Addon_K30_10"
+   ],
+   "good": [
+    "Addon_K30_09",
+    "Addon_K30_05"
+   ],
+   "fun": [
+    "Addon_K30_07",
+    "Addon_K30_17"
+   ]
+  },
+  "mejores": [
+   "Addon_K30_09",
+   "Addon_K30_05",
+   "Addon_K30_14",
+   "Addon_K30_02",
+   "Addon_K30_10",
+   "Addon_K30_20",
+   "Addon_K30_15",
+   "Addon_K30_19"
+  ]
+ },
+ "268435486": {
+  "combos": {
+   "best": [
+    "Addon_K31_17",
+    "Addon_K31_11"
+   ],
+   "solid": [
+    "Addon_K31_03",
+    "Addon_K31_18"
+   ],
+   "good": [
+    "Addon_K31_17",
+    "Addon_K31_05"
+   ],
+   "fun": [
+    "Addon_K31_06",
+    "Addon_K31_20"
+   ]
+  },
+  "mejores": [
+   "Addon_K31_17",
+   "Addon_K31_11",
+   "Addon_K31_19",
+   "Addon_K31_03",
+   "Addon_K31_20",
+   "Addon_K31_18",
+   "Addon_K31_12",
+   "Addon_K31_10"
+  ]
+ },
+ "268435487": {
+  "combos": {
+   "best": [
+    "Addon_K32_06",
+    "Addon_K32_12"
+   ],
+   "solid": [
+    "Addon_K32_12",
+    "Addon_K32_16"
+   ],
+   "good": [
+    "Addon_K32_06",
+    "Addon_K32_04"
+   ],
+   "fun": [
+    "Addon_K32_14",
+    "Addon_K32_17"
+   ]
+  },
+  "mejores": [
+   "Addon_K32_12",
+   "Addon_K32_06",
+   "Addon_K32_04",
+   "Addon_K32_16",
+   "Addon_K32_09",
+   "Addon_K32_10",
+   "Addon_K32_15",
+   "Addon_K32_13"
+  ]
+ },
+ "268435488": {
+  "combos": {
+   "best": [
+    "Addon_K33_16",
+    "Addon_K33_18"
+   ],
+   "solid": [
+    "Addon_K33_10",
+    "Addon_K33_11"
+   ],
+   "good": [
+    "Addon_K33_01",
+    "Addon_K33_06"
+   ],
+   "fun": [
+    "Addon_K33_17",
+    "Addon_K33_03"
+   ]
+  },
+  "mejores": [
+   "Addon_K33_16",
+   "Addon_K33_18",
+   "Addon_K33_01",
+   "Addon_K33_15",
+   "Addon_K33_07",
+   "Addon_K33_13",
+   "Addon_K33_06",
+   "Addon_K33_04"
+  ]
+ },
+ "268435489": {
+  "combos": {
+   "best": [
+    "Addon_K34_07",
+    "Addon_K34_05"
+   ],
+   "solid": [
+    "Addon_K34_07",
+    "Addon_K34_15"
+   ],
+   "good": [
+    "Addon_K34_05",
+    "Addon_K34_08"
+   ],
+   "fun": [
+    "Addon_K34_01",
+    "Addon_K34_11"
+   ]
+  },
+  "mejores": [
+   "Addon_K34_07",
+   "Addon_K34_05",
+   "Addon_K34_18",
+   "Addon_K34_15",
+   "Addon_K34_12",
+   "Addon_K34_17",
+   "Addon_K34_08",
+   "Addon_K34_10"
+  ]
+ },
+ "268435490": {
+  "combos": {
+   "best": [
+    "Addon_K35_19",
+    "Addon_K35_20"
+   ],
+   "solid": [
+    "Addon_K35_11",
+    "Addon_K35_16"
+   ],
+   "good": [
+    "Addon_K35_08",
+    "Addon_K35_09"
+   ],
+   "fun": [
+    "Addon_K35_12",
+    "Addon_K35_06"
+   ]
+  },
+  "mejores": [
+   "Addon_K35_19",
+   "Addon_K35_20",
+   "Addon_K35_13",
+   "Addon_K35_12",
+   "Addon_K35_16",
+   "Addon_K35_08",
+   "Addon_K35_02",
+   "Addon_K35_11"
+  ]
+ },
+ "268435491": {
+  "combos": {
+   "best": [
+    "Addon_K36_20",
+    "Addon_K36_10"
+   ],
+   "solid": [
+    "Addon_K36_15",
+    "Addon_K36_18"
+   ],
+   "good": [
+    "Addon_K36_02",
+    "Addon_K36_09"
+   ],
+   "fun": [
+    "Addon_K36_17",
+    "Addon_K36_19"
+   ]
+  },
+  "mejores": [
+   "Addon_K36_20",
+   "Addon_K36_18",
+   "Addon_K36_15",
+   "Addon_K36_02",
+   "Addon_K36_14",
+   "Addon_K36_10",
+   "Addon_K36_13",
+   "Addon_K36_09"
+  ]
+ },
+ "268435492": {
+  "combos": {
+   "best": [
+    "Addon_K37_16",
+    "Addon_K37_18"
+   ],
+   "solid": [
+    "Addon_K37_18",
+    "Addon_K37_11"
+   ],
+   "good": [
+    "Addon_K37_03",
+    "Addon_K37_06"
+   ],
+   "fun": [
+    "Addon_K37_19",
+    "Addon_K37_17"
+   ]
+  },
+  "mejores": [
+   "Addon_K37_16",
+   "Addon_K37_18",
+   "Addon_K37_11",
+   "Addon_K37_13",
+   "Addon_K37_20",
+   "Addon_K37_03",
+   "Addon_K37_15",
+   "Addon_K37_06"
+  ]
+ },
+ "268435493": {
+  "combos": {
+   "best": [
+    "Addon_K38_19",
+    "Addon_K38_05"
+   ],
+   "solid": [
+    "Addon_K38_20",
+    "Addon_K38_13"
+   ],
+   "good": [
+    "Addon_K38_05",
+    "Addon_K38_06"
+   ],
+   "fun": [
+    "Addon_K38_16",
+    "Addon_K38_17"
+   ]
+  },
+  "mejores": [
+   "Addon_K38_19",
+   "Addon_K38_05",
+   "Addon_K38_13",
+   "Addon_K38_20",
+   "Addon_K38_14",
+   "Addon_K38_11",
+   "Addon_K38_07",
+   "Addon_K38_06"
+  ]
+ },
+ "268435494": {
+  "combos": {
+   "best": [
+    "Addon_K39_19",
+    "Addon_K39_04"
+   ],
+   "solid": [
+    "Addon_K39_12",
+    "Addon_K39_07"
+   ],
+   "good": [
+    "Addon_K39_09",
+    "Addon_K39_05"
+   ],
+   "fun": [
+    "Addon_K39_20",
+    "Addon_K39_17"
+   ]
+  },
+  "mejores": [
+   "Addon_K39_19",
+   "Addon_K39_04",
+   "Addon_K39_17",
+   "Addon_K39_12",
+   "Addon_K39_09",
+   "Addon_K39_20",
+   "Addon_K39_07",
+   "Addon_K39_05"
+  ]
+ },
+ "268435495": {
+  "combos": {
+   "best": [
+    "Addon_K40_11",
+    "Addon_K40_07"
+   ],
+   "solid": [
+    "Addon_K40_12",
+    "Addon_K40_17"
+   ],
+   "good": [
+    "Addon_K40_05",
+    "Addon_K40_03"
+   ],
+   "fun": [
+    "Addon_K40_19",
+    "Addon_K40_12"
+   ]
+  },
+  "mejores": [
+   "Addon_K40_11",
+   "Addon_K40_19",
+   "Addon_K40_12",
+   "Addon_K40_08",
+   "Addon_K40_05",
+   "Addon_K40_03",
+   "Addon_K40_07",
+   "Addon_K40_13"
+  ]
+ },
+ "268435496": {
+  "combos": {
+   "best": [
+    "Addon_K41_10",
+    "Addon_K41_15"
+   ],
+   "solid": [
+    "Addon_K41_14",
+    "Addon_K41_07"
+   ],
+   "good": [
+    "Addon_K41_03",
+    "Addon_K41_09"
+   ],
+   "fun": [
+    "Addon_K41_13",
+    "Addon_K41_11"
+   ]
+  },
+  "mejores": [
+   "Addon_K41_10",
+   "Addon_K41_13",
+   "Addon_K41_16",
+   "Addon_K41_14",
+   "Addon_K41_07",
+   "Addon_K41_15",
+   "Addon_K41_03",
+   "Addon_K41_19"
+  ]
+ },
+ "268435497": {
+  "combos": {
+   "best": [
+    "Addon_K42_17",
+    "Addon_K42_06"
+   ],
+   "solid": [
+    "Addon_K42_10",
+    "Addon_K42_12"
+   ],
+   "good": [
+    "Addon_K42_07",
+    "Addon_K42_02"
+   ],
+   "fun": [
+    "Addon_K42_19",
+    "Addon_K42_07"
+   ]
+  },
+  "mejores": [
+   "Addon_K42_17",
+   "Addon_K42_06",
+   "Addon_K42_19",
+   "Addon_K42_20",
+   "Addon_K42_10",
+   "Addon_K42_12",
+   "Addon_K42_05",
+   "Addon_K42_07"
+  ]
+ },
+ "268435498": {
+  "combos": {
+   "best": [
+    "Addon_K43_18",
+    "Addon_K43_10"
+   ],
+   "solid": [
+    "Addon_K43_14",
+    "Addon_K43_12"
+   ],
+   "good": [
+    "Addon_K43_05",
+    "Addon_K43_09"
+   ],
+   "fun": [
+    "Addon_K43_03",
+    "Addon_K43_17"
+   ]
+  },
+  "mejores": [
+   "Addon_K43_18",
+   "Addon_K43_10",
+   "Addon_K43_05",
+   "Addon_K43_14",
+   "Addon_K43_12",
+   "Addon_K43_17",
+   "Addon_K43_09",
+   "Addon_K43_13"
+  ]
+ },
+ "268435499": {
+  "combos": {
+   "best": [
+    "Addon_K44_10",
+    "Addon_K44_07"
+   ],
+   "solid": [
+    "Addon_K44_10",
+    "Addon_K44_08"
+   ],
+   "good": [
+    "Addon_K44_12",
+    "Addon_K44_04"
+   ],
+   "fun": [
+    "Addon_K44_18",
+    "Addon_K44_04"
+   ]
+  },
+  "mejores": [
+   "Addon_K44_10",
+   "Addon_K44_07",
+   "Addon_K44_08",
+   "Addon_K44_12",
+   "Addon_K44_04",
+   "Addon_K44_05",
+   "Addon_K44_13",
+   "Addon_K44_19"
+  ]
+ },
+ "268435500": {
+  "combos": {
+   "best": [
+    "Addon_K45_18",
+    "Addon_K45_01"
+   ],
+   "solid": [
+    "Addon_K45_02",
+    "Addon_K45_04"
+   ],
+   "good": [
+    "Addon_K45_01",
+    "Addon_K45_04"
+   ],
+   "fun": [
+    "Addon_K45_10",
+    "Addon_K45_07"
+   ]
+  },
+  "mejores": [
+   "Addon_K45_18",
+   "Addon_K45_15",
+   "Addon_K45_01",
+   "Addon_K45_10",
+   "Addon_K45_02",
+   "Addon_K45_04",
+   "Addon_K45_13",
+   "Addon_K45_19"
+  ]
+ }
+}
